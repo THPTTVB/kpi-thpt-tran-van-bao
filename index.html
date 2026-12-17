@@ -139,7 +139,9 @@
       body.is-printing-modal #delete-account-modal,
       body.is-printing-modal #confirm-reset-modal,
       body.is-printing-modal #web-deploy-guide-modal,
-      body.is-printing-modal #change-password-modal {
+      body.is-printing-modal #change-password-modal,
+      body.is-printing-modal #confirm-submit-lock-modal,
+      body.is-printing-modal #return-eval-modal {
         display: none !important;
       }
       body.is-printing-modal #print-preview-modal:not(.hidden) {
@@ -213,7 +215,7 @@
       }
     }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-bottom-24{bottom:-6rem}.-left-24{left:-6rem}.-right-20{right:-5rem}.-top-24{top:-6rem}.right-3{right:0.75rem}.right-4{right:1rem}.top-0{top:0px}.top-1\/2{top:50%}.top-4{top:1rem}.z-10{z-index:10}.z-30{z-index:30}.z-50{z-index:50}.z-\[100\]{z-index:100}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-6{margin-top:1.5rem}.mt-7{margin-top:1.75rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-2{height:0.5rem}.h-20{height:5rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-7{height:1.75rem}.h-80{height:20rem}.h-96{height:24rem}.h-full{height:100%}.max-h-\[92vh\]{max-height:92vh}.max-h-\[94vh\]{max-height:94vh}.max-h-\[90vh\]{max-height:90vh}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-2{width:0.5rem}.w-20{width:5rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-7{width:1.75rem}.w-80{width:20rem}.w-96{width:24rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-7xl{max-width:80rem}.max-w-\[210mm\]{max-width:210mm}.max-w-md{max-width:28rem}.max-w-3xl{max-width:48rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-\[28px\]{border-radius:28px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-0{border-width:0px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-t-4{border-top-width:4px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-200\/90{border-color:rgb(253 230 138 / 0.9)}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.border-amber-500\/40{border-color:rgb(245 158 11 / 0.4)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-orange-100{--tw-border-opacity:1;border-color:rgb(255 237 213 / var(--tw-border-opacity, 1))}.border-orange-200{--tw-border-opacity:1;border-color:rgb(254 215 170 / var(--tw-border-opacity, 1))}.border-orange-200\/70{border-color:rgb(254 215 170 / 0.7)}.border-orange-200\/80{border-color:rgb(254 215 170 / 0.8)}.border-orange-200\/90{border-color:rgb(254 215 170 / 0.9)}.border-orange-300\/80{border-color:rgb(253 186 116 / 0.8)}.border-orange-600{--tw-border-opacity:1;border-color:rgb(234 88 12 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-white\/25{border-color:rgb(255 255 255 / 0.25)}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183 / var(--tw-border-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-200\/45{background-color:rgb(253 230 138 / 0.45)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/90{background-color:rgb(255 251 235 / 0.9)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-950\/60{background-color:rgb(69 26 3 / 0.6)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-navy-900{--tw-bg-opacity:1;background-color:rgb(124 45 18 / var(--tw-bg-opacity, 1))}.bg-orange-50{--tw-bg-opacity:1;background-color:rgb(255 247 237 / var(--tw-bg-opacity, 1))}.bg-orange-50\/30{background-color:rgb(255 247 237 / 0.3)}.bg-orange-50\/50{background-color:rgb(255 247 237 / 0.5)}.bg-orange-50\/70{background-color:rgb(255 247 237 / 0.7)}.bg-orange-600\/10{background-color:rgb(234 88 12 / 0.1)}.bg-rose-200\/40{background-color:rgb(254 205 211 / 0.4)}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900\/75{background-color:rgb(15 23 42 / 0.75)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-white\/85{background-color:rgb(255 255 255 / 0.85)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-slate-900\/70{background-color:rgb(15 23 42 / 0.7)}.bg-slate-900\/80{background-color:rgb(15 23 42 / 0.8)}.bg-orange-500{--tw-bg-opacity:1;background-color:rgb(249 115 22 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-100\/90{--tw-gradient-from:rgb(254 243 199 / 0.9) var(--tw-gradient-from-position);--tw-gradient-to:rgb(254 243 199 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-50{--tw-gradient-from:#fffbeb var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 251 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-50\/95{--tw-gradient-from:rgb(255 251 235 / 0.95) var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 251 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-navy-900{--tw-gradient-from:#7c2d12 var(--tw-gradient-from-position);--tw-gradient-to:rgb(124 45 18 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-orange-500{--tw-gradient-from:#f97316 var(--tw-gradient-from-position);--tw-gradient-to:rgb(249 115 22 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-orange-600{--tw-gradient-from:#ea580c var(--tw-gradient-from-position);--tw-gradient-to:rgb(234 88 12 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-amber-600{--tw-gradient-to:rgb(217 119 6 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #d97706 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-orange-50{--tw-gradient-to:rgb(255 247 237 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fff7ed var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-orange-50\/95{--tw-gradient-to:rgb(255 247 237 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(255 247 237 / 0.95) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-orange-800{--tw-gradient-to:rgb(154 52 18 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #9a3412 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-amber-700{--tw-gradient-to:#b45309 var(--tw-gradient-to-position)}.to-rose-100\/80{--tw-gradient-to:rgb(255 228 230 / 0.8) var(--tw-gradient-to-position)}.to-rose-50{--tw-gradient-to:#fff1f2 var(--tw-gradient-to-position)}.to-rose-50\/95{--tw-gradient-to:rgb(255 241 242 / 0.95) var(--tw-gradient-to-position)}.to-rose-600{--tw-gradient-to:#e11d48 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.pb-3{padding-bottom:0.75rem}.pl-4{padding-left:1rem}.pr-11{padding-right:2.75rem}.pt-2\.5{padding-top:0.625rem}.pt-4{padding-top:1rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-amber-100{--tw-text-opacity:1;color:rgb(254 243 199 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-900\/70{color:rgb(120 53 15 / 0.7)}.text-amber-900\/75{color:rgb(120 53 15 / 0.75)}.text-amber-900\/80{color:rgb(120 53 15 / 0.8)}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-amber-950\/90{color:rgb(69 26 3 / 0.9)}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-navy-900{--tw-text-opacity:1;color:rgb(124 45 18 / var(--tw-text-opacity, 1))}.text-navy-950{--tw-text-opacity:1;color:rgb(67 20 7 / var(--tw-text-opacity, 1))}.text-orange-600{--tw-text-opacity:1;color:rgb(234 88 12 / var(--tw-text-opacity, 1))}.text-orange-700{--tw-text-opacity:1;color:rgb(194 65 12 / var(--tw-text-opacity, 1))}.text-orange-800{--tw-text-opacity:1;color:rgb(154 52 18 / var(--tw-text-opacity, 1))}.text-orange-900{--tw-text-opacity:1;color:rgb(124 45 18 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-emerald-950{--tw-text-opacity:1;color:rgb(2 44 34 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.accent-amber-600{accent-color:#d97706}.accent-navy-900{accent-color:#7c2d12}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_24px_60px_-20px_rgba\(154\2c 52\2c 18\2c 0\.22\)\]{--tw-shadow:0 24px 60px -20px rgba(154,52,18,0.22);--tw-shadow-colored:0 24px 60px -20px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-orange-500\/25{--tw-shadow-color:rgb(249 115 22 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-amber-200\/70{--tw-ring-color:rgb(253 230 138 / 0.7)}.ring-orange-200{--tw-ring-opacity:1;--tw-ring-color:rgb(254 215 170 / var(--tw-ring-opacity, 1))}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-300:hover{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.hover\:bg-navy-800:hover{--tw-bg-opacity:1;background-color:rgb(154 52 18 / var(--tw-bg-opacity, 1))}.hover\:bg-orange-100:hover{--tw-bg-opacity:1;background-color:rgb(255 237 213 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-white\/25:hover{background-color:rgb(255 255 255 / 0.25)}.hover\:from-orange-700:hover{--tw-gradient-from:#c2410c var(--tw-gradient-from-position);--tw-gradient-to:rgb(194 65 12 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:via-amber-700:hover{--tw-gradient-to:rgb(180 83 9 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #b45309 var(--tw-gradient-via-position), var(--tw-gradient-to)}.hover\:to-rose-700:hover{--tw-gradient-to:#be123c var(--tw-gradient-to-position)}.hover\:text-orange-900:hover{--tw-text-opacity:1;color:rgb(124 45 18 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(252 211 77 / var(--tw-ring-opacity, 1))}.focus\:ring-orange-400:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(251 146 60 / var(--tw-ring-opacity, 1))}.focus\:ring-orange-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(249 115 22 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:p-10{padding:2.5rem}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:pt-4{padding-top:1rem}}@media (min-width: 768px){.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-end{justify-content:flex-end}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:inline{display:inline}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:border-b-0{border-bottom-width:0px}.lg\:border-r{border-right-width:1px}}@media (min-width: 1280px){.xl\:inline{display:inline}.xl\:flex-row{flex-direction:row}.xl\:items-center{align-items:center}.xl\:self-center{align-self:center}}</style></head>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-bottom-24{bottom:-6rem}.-left-24{left:-6rem}.-right-20{right:-5rem}.-top-24{top:-6rem}.right-3{right:0.75rem}.right-4{right:1rem}.top-0{top:0px}.top-1\/2{top:50%}.top-4{top:1rem}.z-10{z-index:10}.z-30{z-index:30}.z-50{z-index:50}.z-\[100\]{z-index:100}.z-\[60\]{z-index:60}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-6{margin-top:1.5rem}.mt-7{margin-top:1.75rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-2{height:0.5rem}.h-20{height:5rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-7{height:1.75rem}.h-80{height:20rem}.h-96{height:24rem}.h-full{height:100%}.max-h-\[90vh\]{max-height:90vh}.max-h-\[92vh\]{max-height:92vh}.max-h-\[94vh\]{max-height:94vh}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-2{width:0.5rem}.w-20{width:5rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-7{width:1.75rem}.w-80{width:20rem}.w-96{width:24rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-7xl{max-width:80rem}.max-w-\[210mm\]{max-width:210mm}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-\[28px\]{border-radius:28px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-0{border-width:0px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-t-4{border-top-width:4px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-200\/90{border-color:rgb(253 230 138 / 0.9)}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.border-amber-500\/40{border-color:rgb(245 158 11 / 0.4)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183 / var(--tw-border-opacity, 1))}.border-orange-100{--tw-border-opacity:1;border-color:rgb(255 237 213 / var(--tw-border-opacity, 1))}.border-orange-200{--tw-border-opacity:1;border-color:rgb(254 215 170 / var(--tw-border-opacity, 1))}.border-orange-200\/70{border-color:rgb(254 215 170 / 0.7)}.border-orange-200\/80{border-color:rgb(254 215 170 / 0.8)}.border-orange-200\/90{border-color:rgb(254 215 170 / 0.9)}.border-orange-300\/80{border-color:rgb(253 186 116 / 0.8)}.border-orange-600{--tw-border-opacity:1;border-color:rgb(234 88 12 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-white\/25{border-color:rgb(255 255 255 / 0.25)}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-200\/45{background-color:rgb(253 230 138 / 0.45)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/90{background-color:rgb(255 251 235 / 0.9)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-950\/60{background-color:rgb(69 26 3 / 0.6)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-navy-900{--tw-bg-opacity:1;background-color:rgb(124 45 18 / var(--tw-bg-opacity, 1))}.bg-orange-50{--tw-bg-opacity:1;background-color:rgb(255 247 237 / var(--tw-bg-opacity, 1))}.bg-orange-50\/30{background-color:rgb(255 247 237 / 0.3)}.bg-orange-50\/50{background-color:rgb(255 247 237 / 0.5)}.bg-orange-50\/70{background-color:rgb(255 247 237 / 0.7)}.bg-orange-600\/10{background-color:rgb(234 88 12 / 0.1)}.bg-rose-200\/40{background-color:rgb(254 205 211 / 0.4)}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900\/70{background-color:rgb(15 23 42 / 0.7)}.bg-slate-900\/75{background-color:rgb(15 23 42 / 0.75)}.bg-slate-900\/80{background-color:rgb(15 23 42 / 0.8)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-white\/85{background-color:rgb(255 255 255 / 0.85)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-orange-500{--tw-bg-opacity:1;background-color:rgb(249 115 22 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-100\/90{--tw-gradient-from:rgb(254 243 199 / 0.9) var(--tw-gradient-from-position);--tw-gradient-to:rgb(254 243 199 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-50{--tw-gradient-from:#fffbeb var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 251 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-50\/95{--tw-gradient-from:rgb(255 251 235 / 0.95) var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 251 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-navy-900{--tw-gradient-from:#7c2d12 var(--tw-gradient-from-position);--tw-gradient-to:rgb(124 45 18 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-orange-500{--tw-gradient-from:#f97316 var(--tw-gradient-from-position);--tw-gradient-to:rgb(249 115 22 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-orange-600{--tw-gradient-from:#ea580c var(--tw-gradient-from-position);--tw-gradient-to:rgb(234 88 12 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-700{--tw-gradient-from:#be123c var(--tw-gradient-from-position);--tw-gradient-to:rgb(190 18 60 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-amber-600{--tw-gradient-to:rgb(217 119 6 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #d97706 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-orange-50{--tw-gradient-to:rgb(255 247 237 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fff7ed var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-orange-50\/95{--tw-gradient-to:rgb(255 247 237 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(255 247 237 / 0.95) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-orange-800{--tw-gradient-to:rgb(154 52 18 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #9a3412 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-amber-700{--tw-gradient-to:#b45309 var(--tw-gradient-to-position)}.to-orange-700{--tw-gradient-to:#c2410c var(--tw-gradient-to-position)}.to-rose-100\/80{--tw-gradient-to:rgb(255 228 230 / 0.8) var(--tw-gradient-to-position)}.to-rose-50{--tw-gradient-to:#fff1f2 var(--tw-gradient-to-position)}.to-rose-50\/95{--tw-gradient-to:rgb(255 241 242 / 0.95) var(--tw-gradient-to-position)}.to-rose-600{--tw-gradient-to:#e11d48 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-3{padding-bottom:0.75rem}.pl-4{padding-left:1rem}.pr-11{padding-right:2.75rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-2\.5{padding-top:0.625rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-amber-100{--tw-text-opacity:1;color:rgb(254 243 199 / var(--tw-text-opacity, 1))}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-900\/70{color:rgb(120 53 15 / 0.7)}.text-amber-900\/75{color:rgb(120 53 15 / 0.75)}.text-amber-900\/80{color:rgb(120 53 15 / 0.8)}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-amber-950\/90{color:rgb(69 26 3 / 0.9)}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-emerald-950{--tw-text-opacity:1;color:rgb(2 44 34 / var(--tw-text-opacity, 1))}.text-navy-900{--tw-text-opacity:1;color:rgb(124 45 18 / var(--tw-text-opacity, 1))}.text-navy-950{--tw-text-opacity:1;color:rgb(67 20 7 / var(--tw-text-opacity, 1))}.text-orange-600{--tw-text-opacity:1;color:rgb(234 88 12 / var(--tw-text-opacity, 1))}.text-orange-700{--tw-text-opacity:1;color:rgb(194 65 12 / var(--tw-text-opacity, 1))}.text-orange-800{--tw-text-opacity:1;color:rgb(154 52 18 / var(--tw-text-opacity, 1))}.text-orange-900{--tw-text-opacity:1;color:rgb(124 45 18 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-rose-950{--tw-text-opacity:1;color:rgb(76 5 25 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.accent-amber-600{accent-color:#d97706}.accent-navy-900{accent-color:#7c2d12}.accent-rose-600{accent-color:#e11d48}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_24px_60px_-20px_rgba\(154\2c 52\2c 18\2c 0\.22\)\]{--tw-shadow:0 24px 60px -20px rgba(154,52,18,0.22);--tw-shadow-colored:0 24px 60px -20px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-orange-500\/25{--tw-shadow-color:rgb(249 115 22 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-amber-200\/70{--tw-ring-color:rgb(253 230 138 / 0.7)}.ring-orange-200{--tw-ring-opacity:1;--tw-ring-color:rgb(254 215 170 / var(--tw-ring-opacity, 1))}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-300:hover{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-navy-800:hover{--tw-bg-opacity:1;background-color:rgb(154 52 18 / var(--tw-bg-opacity, 1))}.hover\:bg-orange-100:hover{--tw-bg-opacity:1;background-color:rgb(255 237 213 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-white\/25:hover{background-color:rgb(255 255 255 / 0.25)}.hover\:from-orange-700:hover{--tw-gradient-from:#c2410c var(--tw-gradient-from-position);--tw-gradient-to:rgb(194 65 12 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:via-amber-700:hover{--tw-gradient-to:rgb(180 83 9 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #b45309 var(--tw-gradient-via-position), var(--tw-gradient-to)}.hover\:to-rose-700:hover{--tw-gradient-to:#be123c var(--tw-gradient-to-position)}.hover\:text-orange-900:hover{--tw-text-opacity:1;color:rgb(124 45 18 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(252 211 77 / var(--tw-ring-opacity, 1))}.focus\:ring-orange-400:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(251 146 60 / var(--tw-ring-opacity, 1))}.focus\:ring-orange-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(249 115 22 / var(--tw-ring-opacity, 1))}.focus\:ring-rose-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(244 63 94 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:p-10{padding:2.5rem}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:pt-4{padding-top:1rem}}@media (min-width: 768px){.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-end{justify-content:flex-end}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:inline{display:inline}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:border-b-0{border-bottom-width:0px}.lg\:border-r{border-right-width:1px}}@media (min-width: 1280px){.xl\:inline{display:inline}.xl\:flex-row{flex-direction:row}.xl\:items-center{align-items:center}.xl\:self-center{align-self:center}}</style></head>
 <body class="min-h-screen flex flex-col">
 
   <!-- THÔNG BÁO TOAST -->
@@ -523,7 +525,7 @@
           <div class="text-[11px] font-bold text-amber-300 uppercase" id="bm02-modal-sub">Biểu mẫu 02 • Giao nhiệm vụ cá nhân</div>
           <h3 class="font-extrabold text-base" id="bm02-modal-title">Chỉnh sửa Phiếu giao việc</h3>
         </div>
-        <button type="button" onclick="document.getElementById('task-assign-modal').classList.add('hidden')" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">
+        <button type="button" onclick="closeBm02EditModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">
           <i data-lucide="x" class="lucide lucide-x w-4 h-4"></i>
         </button>
       </div>
@@ -531,7 +533,7 @@
       <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
         <div id="bm02-axis-totals" class="text-xs font-bold"></div>
         <div class="flex items-center gap-2">
-          <button type="button" onclick="document.getElementById('task-assign-modal').classList.add('hidden')" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold">Đóng</button>
+          <button type="button" onclick="closeBm02EditModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold">Đóng</button>
           <button type="button" onclick="saveBm02Modal()" class="px-5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-extrabold">Lưu Phiếu giao việc (70,0đ)</button>
         </div>
       </div>
@@ -754,6 +756,72 @@
       <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex justify-end gap-2">
         <button type="button" id="cpm-cancel-btn" onclick="closeChangePasswordModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold">Đóng</button>
         <button type="button" onclick="submitChangePassword()" class="px-5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-extrabold">Lưu mật khẩu mới</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL XÁC NHẬN GỬI CHÍNH THỨC & KHÓA KẾT QUẢ TỰ CHẤM ĐIỂM -->
+  <div id="confirm-submit-lock-modal" class="hidden fixed inset-0 z-[60] bg-slate-900/80 backdrop-blur-xs flex items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl border border-amber-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-navy-900 to-orange-700 text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="lock" class="lucide lucide-lock w-4 h-4 text-amber-300"></i>
+          <h3 class="font-extrabold text-sm" id="csl-title">Xác nhận gửi kết quả tự chấm</h3>
+        </div>
+        <button type="button" onclick="closeConfirmSubmitLockModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">
+          <i data-lucide="x" class="lucide lucide-x w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-3 text-xs text-slate-700 leading-relaxed">
+        <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-300 text-amber-950 font-semibold flex items-start gap-2.5">
+          <i data-lucide="alert-triangle" class="lucide lucide-alert-triangle w-5 h-5 text-orange-600 shrink-0 mt-0.5"></i>
+          <div id="csl-message">
+            Sau khi bấm <strong>Gửi chính thức &amp; Khóa</strong>, bạn sẽ <strong>không thể tự chỉnh sửa lại</strong> kết quả đã gửi. Việc mở lại chỉ thực hiện được khi cấp có thẩm quyền gửi trả lại.
+          </div>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-700" id="csl-summary"></div>
+      </div>
+      <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex justify-end gap-2">
+        <button type="button" onclick="closeConfirmSubmitLockModal()" class="px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700">Xem lại</button>
+        <button type="button" onclick="confirmSubmitLockAction()" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-sm">🔒 Gửi chính thức &amp; Khóa</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL GỬI TRẢ LẠI KẾT QUẢ TỰ CHẤM (HIỆU TRƯỞNG, PHÓ HIỆU TRƯỞNG, TỔ TRƯỞNG) -->
+  <div id="return-eval-modal" class="hidden fixed inset-0 z-[60] bg-slate-900/80 backdrop-blur-xs flex items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-rose-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-rose-700 to-orange-700 text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="undo-2" class="lucide lucide-undo-2 w-4 h-4 text-amber-200"></i>
+          <h3 class="font-extrabold text-sm" id="rem-title">Gửi trả lại kết quả tự chấm điểm</h3>
+        </div>
+        <button type="button" onclick="closeReturnEvalModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">
+          <i data-lucide="x" class="lucide lucide-x w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-4 text-xs text-slate-700">
+        <div class="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-950" id="rem-target-info"></div>
+        <div>
+          <label class="block font-extrabold text-slate-800 mb-1.5">Lý do gửi trả lại / Yêu cầu bổ sung *</label>
+          <textarea id="rem-reason" rows="3" class="w-full px-3 py-2 rounded-xl border border-rose-300 focus:outline-none focus:ring-2 focus:ring-rose-500 text-xs" placeholder="Nhập rõ nội dung cần chỉnh sửa, bổ sung minh chứng để người tự chấm thực hiện lại..."></textarea>
+          <div class="flex flex-wrap gap-1.5 mt-2">
+            <button type="button" onclick="setReturnReasonPreset('Thiếu minh chứng cụ thể cho các tiêu chí đã tự chấm.')" class="px-2 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 border border-orange-200 text-[11px] font-semibold text-amber-950">Thiếu minh chứng</button>
+            <button type="button" onclick="setReturnReasonPreset('Đề nghị rà soát, tự chấm lại điểm một số mục chưa sát thực tế.')" class="px-2 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 border border-orange-200 text-[11px] font-semibold text-amber-950">Rà soát lại mức điểm</button>
+            <button type="button" onclick="setReturnReasonPreset('Cần bổ sung nhận xét ưu điểm, hạn chế đầy đủ hơn trước khi chốt.')" class="px-2 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 border border-orange-200 text-[11px] font-semibold text-amber-950">Bổ sung nhận xét</button>
+          </div>
+        </div>
+        <div id="rem-reset-official-wrap" class="hidden p-3 rounded-xl bg-amber-50 border border-amber-200">
+          <label class="flex items-start gap-2 font-semibold text-amber-950 cursor-pointer">
+            <input type="checkbox" id="rem-reset-official" class="w-4 h-4 mt-0.5 accent-rose-600">
+            <span>Đồng thời đưa hồ sơ về trạng thái <strong>Chưa đánh giá / Hủy xác nhận PHT cũ</strong> để chấm lại sau khi cá nhân gửi lại.</span>
+          </label>
+        </div>
+        <div id="rem-error" class="hidden text-xs font-bold text-rose-700 bg-rose-50 border border-rose-200 px-3 py-2 rounded-xl"></div>
+      </div>
+      <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex justify-end gap-2">
+        <button type="button" onclick="closeReturnEvalModal()" class="px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700">Hủy</button>
+        <button type="button" onclick="confirmReturnEvalAction()" class="px-5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold shadow-sm">↩ Xác nhận gửi trả lại</button>
       </div>
     </div>
   </div>
@@ -1471,8 +1539,23 @@
     let selectedEvalStaffDept = 'ALL';
     let selectedEvalStaffStatus = 'ALL';
     let pendingDeleteUserId = null;
+    let pendingSubmitLockContext = null;
+    let pendingReturnContext = null;
     let forcePasswordChangeMode = false;
     let manualUsernameEdit = false;
+    let accSearchKeyword = '';
+    let accDeptFilter = 'ALL';
+
+    function getTodayVi() {
+      const d = new Date();
+      const dd = String(d.getDate()).padStart(2, '0');
+      const mm = String(d.getMonth() + 1).padStart(2, '0');
+      return `${dd}/${mm}/${d.getFullYear()}`;
+    }
+
+    function isOrgLockedForTT(ev) {
+      return Boolean(ev && (ev.ttSubmitted || ev.htFinalized || ev.evaluated || ev.vpConfirmed));
+    }
 
     function isTeamMemberRole(user) {
       return Boolean(user && user.dept !== 'BGH' && user.role !== 'TT' && user.role !== 'HT' && user.role !== 'PHT');
@@ -1518,6 +1601,16 @@
       return d ? d.name : deptId;
     }
 
+    function syncDeptHeadsFromUsers() {
+      DEPARTMENTS.forEach(d => {
+        const head = USERS_DATA.find(u => u.dept === d.id && u.role === 'TT');
+        if (head) {
+          d.headId = head.id;
+          d.headName = head.name;
+        }
+      });
+    }
+
     // ==================== LƯU TRỮ LOCALSTORAGE & ĐỒNG BỘ FIREBASE ====================
     function safeGetLocal(key) {
       try { return localStorage.getItem(key); } catch (e) { return null; }
@@ -1536,6 +1629,15 @@
         evaluated: false,
         evaluatedBy: '',
         evaluatedDate: '',
+        ttSubmitted: false,
+        ttSubmittedBy: '',
+        ttSubmittedDate: '',
+        htFinalized: false,
+        draftSaved: false,
+        returned: false,
+        returnedBy: '',
+        returnedDate: '',
+        returnReason: '',
         vpConfirmed: false,
         vpConfirmedBy: '',
         vpConfirmedDate: '',
@@ -1584,6 +1686,12 @@
       const se = {
         submitted: false,
         submittedDate: '',
+        draftSaved: false,
+        draftSavedDate: '',
+        returned: false,
+        returnedBy: '',
+        returnedDate: '',
+        returnReason: '',
         a1: 10.0,
         a2: 14.5,
         a3: 4.5,
@@ -1652,6 +1760,7 @@
       if (!data || !Array.isArray(data.users) || data.users.length === 0) return;
       appState = data;
       USERS_DATA = appState.users;
+      syncDeptHeadsFromUsers();
       safeSetLocal(STORAGE_KEY, JSON.stringify(appState));
 
       if (!currentUser) {
@@ -1668,8 +1777,11 @@
         const activeTag = (document.activeElement?.tagName || '').toUpperCase();
         const isTyping = activeTag === 'INPUT' || activeTag === 'TEXTAREA' || activeTag === 'SELECT';
         const hasOpenModal = editingTc01Context || editingBm02Context || editingOrgEvalContext || editingStaffEvalContext ||
+          pendingSubmitLockContext || pendingReturnContext ||
           !document.getElementById('account-form-modal').classList.contains('hidden') ||
-          !document.getElementById('print-preview-modal').classList.contains('hidden');
+          !document.getElementById('print-preview-modal').classList.contains('hidden') ||
+          !document.getElementById('confirm-submit-lock-modal').classList.contains('hidden') ||
+          !document.getElementById('return-eval-modal').classList.contains('hidden');
         if (!hasOpenModal && !isTyping) {
           if (currentView === 'dashboard') renderDashboardView();
           else if (currentView === 'org') renderOrgTc01View();
@@ -1726,6 +1838,7 @@
           if (parsed && Array.isArray(parsed.users) && parsed.users.length > 0) {
             appState = parsed;
             USERS_DATA = appState.users;
+            syncDeptHeadsFromUsers();
             return;
           }
         }
@@ -1878,6 +1991,22 @@
       return false;
     }
 
+    function canReturnSelfEval(viewer, targetUser) {
+      if (!viewer || !targetUser || viewer.id === targetUser.id) return false;
+      if (viewer.role === 'HT') return targetUser.role !== 'HT';
+      if (viewer.role === 'PHT') return (viewer.subDepts || []).includes(targetUser.dept);
+      if (viewer.role === 'TT') return targetUser.dept === viewer.dept;
+      return false;
+    }
+
+    function canReturnOrgEval(viewer, deptId) {
+      if (!viewer || !deptId) return false;
+      if (viewer.role === 'HT') return true;
+      const dept = DEPARTMENTS.find(d => d.id === deptId);
+      if (!dept) return false;
+      return viewer.role === 'PHT' && (dept.vpId === viewer.id || (viewer.subDepts || []).includes(deptId));
+    }
+
     // ==================== ĐĂNG NHẬP & ĐỔI MẬT KHẨU ====================
     function updateAllCounters() {
       const count = USERS_DATA.length;
@@ -1992,7 +2121,17 @@
 
     function logout() {
       currentUser = null;
-      document.getElementById('change-password-modal').classList.add('hidden');
+      editingTc01Context = null;
+      editingBm02Context = null;
+      editingOrgEvalContext = null;
+      editingStaffEvalContext = null;
+      pendingSubmitLockContext = null;
+      pendingReturnContext = null;
+      pendingDeleteUserId = null;
+      ['#change-password-modal', '#tc01-edit-modal', '#task-assign-modal', '#org-eval-modal', '#staff-eval-modal', '#account-form-modal', '#delete-account-modal', '#confirm-submit-lock-modal', '#return-eval-modal', '#print-preview-modal'].forEach(sel => {
+        document.querySelector(sel)?.classList.add('hidden');
+      });
+      document.body.classList.remove('is-printing-modal');
       document.getElementById('app-shell').classList.add('hidden');
       document.getElementById('login-screen').classList.remove('hidden');
       document.getElementById('login-password').value = '';
@@ -2141,6 +2280,8 @@
       const staffEvaluatedCount = evalTargets.filter(u => ensureStaffEvalRecord(u, currentEvalPeriodKey).evaluated).length;
       const memberTargets = USERS_DATA.filter(u => isTeamMemberRole(u));
       const scoreConfirmedCount = memberTargets.filter(u => ensureStaffEvalRecord(u, currentEvalPeriodKey).vpConfirmed).length;
+      const mySelf = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      const myCalc = calcSelfScoreParts(currentUser, currentEvalPeriodKey);
 
       let roleGuideHtml = '';
       if (currentUser.role === 'HT') {
@@ -2149,7 +2290,7 @@
             <div class="text-xs text-amber-950 space-y-1">
               <div class="font-extrabold text-sm">Thẩm quyền Hiệu trưởng (${escapeHtml(currentUser.name)})</div>
               <p>• Giao nhiệm vụ Tổ (<strong>Mẫu TC-01</strong>) và trực tiếp <strong>đánh giá, xếp loại 07 Tổ</strong> chuyên môn &amp; Tổ Văn phòng.</p>
-              <p>• Trực tiếp giao việc &amp; <strong>đánh giá 03 Phó Hiệu trưởng và 07 Tổ trưởng</strong>; tự chấm điểm cá nhân và quản lý <strong>${USERS_DATA.length} tài khoản</strong>.</p>
+              <p>• Trực tiếp giao việc &amp; <strong>đánh giá 03 Phó Hiệu trưởng và 07 Tổ trưởng</strong>; quản lý <strong>${USERS_DATA.length} tài khoản</strong>. Tự chấm kỳ này: <strong>${mySelf.submitted ? fmt2(myCalc.total) + ' / 100đ (Đã gửi &amp; khóa)' : (mySelf.returned ? 'Đã gửi trả lại — cần sửa và gửi lại' : 'Chưa gửi')}</strong>.</p>
             </div>
             <div class="flex flex-wrap gap-2 shrink-0">
               <button onclick="switchMainView('self-eval')" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white text-xs font-extrabold">Tự chấm cá nhân</button>
@@ -2188,14 +2329,12 @@
             </div>
           </div>`;
       } else {
-        const mySelf = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
-        const myCalc = calcSelfScoreParts(currentUser, currentEvalPeriodKey);
         roleGuideHtml = `
           <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 flex flex-col md:flex-row md:items-center justify-between gap-3">
             <div class="text-xs text-indigo-950 space-y-1">
               <div class="font-extrabold text-sm">Xin chào ${escapeHtml(currentUser.name)} (${escapeHtml(currentUser.title)} — ${getDeptName(currentUser.dept)})</div>
               <p>• Vào mục <strong>Nhận giao việc</strong> để xem chi tiết Phiếu giao nhiệm vụ 70,0 điểm và ký xác nhận nhận nhiệm vụ.</p>
-              <p>• Vào mục <strong>Tự chấm điểm cá nhân</strong> để kê khai kết quả, minh chứng và tự chấm điểm 4 Quý (mỗi Quý 03 kỳ đánh giá) &amp; Cả năm. Điểm tự chấm kỳ này: <strong>${mySelf.submitted ? fmt2(myCalc.total) + ' / 100đ' : 'Chưa gửi'}</strong>.</p>
+              <p>• Vào mục <strong>Tự chấm điểm cá nhân</strong> để kê khai kết quả, minh chứng và tự chấm điểm 4 Quý (mỗi Quý 03 kỳ đánh giá) &amp; Cả năm. Điểm tự chấm kỳ này: <strong>${mySelf.submitted ? fmt2(myCalc.total) + ' / 100đ (Đã gửi &amp; khóa)' : (mySelf.returned ? 'Đã gửi trả lại — cần sửa và gửi lại' : 'Chưa gửi')}</strong>.</p>
             </div>
             <div class="flex flex-wrap gap-2 shrink-0">
               <button onclick="switchMainView('tasks')" class="px-3.5 py-2 rounded-xl bg-navy-900 text-white text-xs font-extrabold">Nhận giao việc</button>
@@ -2502,7 +2641,7 @@
         <div>
           <div class="flex items-center justify-between mb-2">
             <span class="font-extrabold text-amber-900">Bảng Điều chỉnh, Bổ sung / Nhiệm vụ đột xuất trong kỳ</span>
-            <button type="button" onclick="editingTc01Context.draft.adjustments.push({date:'16/12/2026',code:'ĐX01',content:'',basis:'Theo chỉ đạo của Hiệu trưởng',pointsNote:'Giữ tổng B1=30đ'});renderTc01ModalBody()" class="px-3 py-1 rounded-lg bg-amber-500 text-navy-950 font-extrabold">+ Thêm điều chỉnh</button>
+            <button type="button" onclick="editingTc01Context.draft.adjustments.push({date:'${getTodayVi()}',code:'ĐX01',content:'',basis:'Theo chỉ đạo của Hiệu trưởng',pointsNote:'Giữ tổng B1=30đ'});renderTc01ModalBody()" class="px-3 py-1 rounded-lg bg-amber-500 text-navy-950 font-extrabold">+ Thêm điều chỉnh</button>
           </div>
           <div class="overflow-x-auto border rounded-xl">
             <table class="w-full text-left">
@@ -2552,7 +2691,7 @@
         'Chủ trì, phối hợp; minh chứng': t.owner,
         'Điểm tối đa': t.max
       }));
-      const rowsAdj = (sheet.adjustments.length ? sheet.adjustments : [{ date: '16/12/2026', code: 'ĐX01', content: 'Ví dụ nhiệm vụ điều chỉnh trong quý', basis: 'Kế hoạch trường', pointsNote: 'Giữ nguyên 30đ' }]).map(a => ({
+      const rowsAdj = (sheet.adjustments.length ? sheet.adjustments : [{ date: getTodayVi(), code: 'ĐX01', content: 'Ví dụ nhiệm vụ điều chỉnh trong quý', basis: 'Kế hoạch trường', pointsNote: 'Giữ nguyên 30đ' }]).map(a => ({
         'Ngày ghi nhận': a.date,
         'Mã nhiệm vụ': a.code,
         'Nội dung điều chỉnh / bổ sung': a.content,
@@ -2719,7 +2858,7 @@
       if (!currentUser) return;
       const bm = ensureBm02Record(currentUser, currentQuarter);
       bm.memberAccepted = true;
-      bm.memberAcceptedDate = '16/12/2026';
+      bm.memberAcceptedDate = getTodayVi();
       saveState();
       renderTasksBm02View();
       showToast(`Đã xác nhận Nhận giao việc (${QUARTER_LABELS[currentQuarter]}) thành công!`);
@@ -2756,7 +2895,7 @@
               </div>
               <div class="flex flex-wrap items-center gap-2">
                 ${bm.memberAccepted
-                  ? `<span class="px-3.5 py-2 rounded-xl bg-emerald-100 text-emerald-900 border border-emerald-300 text-xs font-extrabold">✓ Đã xác nhận Nhận giao việc (${bm.memberAcceptedDate})</span>`
+                  ? `<span class="px-3.5 py-2 rounded-xl bg-emerald-100 text-emerald-900 border border-emerald-300 text-xs font-extrabold">✓ Đã xác nhận Nhận giao việc (${escapeHtml(bm.memberAcceptedDate)})</span>`
                   : `<button type="button" onclick="acceptPersonalAssignmentBm02()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs">✓ Ký xác nhận Nhận giao việc</button>`}
                 <button type="button" onclick="downloadBm02UserExcel('${currentUser.id}')" class="px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold">Xuất Excel</button>
                 <button type="button" onclick="printBm02A4('${currentUser.id}')" class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-extrabold">In Phiếu BM 02 (A4)</button>
@@ -2910,7 +3049,7 @@
       const bm = ensureBm02Record(target, currentQuarter);
       bm.vpConfirmed = true;
       bm.vpConfirmedBy = `${currentUser.title} ${currentUser.name}`;
-      bm.vpConfirmedDate = '16/12/2026';
+      bm.vpConfirmedDate = getTodayVi();
       saveState();
       renderTasksBm02View();
       showToast(`Đã ký xác nhận Phiếu giao nhiệm vụ của ${target.name}!`);
@@ -2926,7 +3065,7 @@
           if (!bm.vpConfirmed) {
             bm.vpConfirmed = true;
             bm.vpConfirmedBy = `${currentUser.title} ${currentUser.name}`;
-            bm.vpConfirmedDate = '16/12/2026';
+            bm.vpConfirmedDate = getTodayVi();
             cnt++;
           }
         }
@@ -2953,6 +3092,11 @@
       renderBm02ModalBody();
       document.getElementById('task-assign-modal').classList.remove('hidden');
       lucide.createIcons();
+    }
+
+    function closeBm02EditModal() {
+      editingBm02Context = null;
+      document.getElementById('task-assign-modal').classList.add('hidden');
     }
 
     function renderBm02ModalBody() {
@@ -3225,6 +3369,10 @@
       const calc = calcSelfScoreParts(currentUser, currentEvalPeriodKey);
       const rk = classifyRankByScore(calc.total);
       const qCfg = QUARTER_CONFIG[currentQuarter];
+      const isLocked = Boolean(se.submitted);
+      const isReturned = !isLocked && Boolean(se.returned);
+      const isQuarterAvgLocked = Boolean(ensureSelfEvalRecord(currentUser, currentQuarter).submitted);
+      const dis = isLocked ? 'disabled' : '';
 
       const periodPills = currentQuarter !== 'YEAR' ? `
         <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-100">
@@ -3233,20 +3381,42 @@
             const pSe = ensureSelfEvalRecord(currentUser, p.key);
             const pCalc = calcSelfScoreParts(currentUser, p.key);
             const act = currentEvalPeriodKey === p.key;
+            const mark = pSe.submitted ? `🔒 ${fmt2(pCalc.total)}đ` : (pSe.returned ? '↩ Trả lại' : (pSe.draftSaved ? `Nháp ${fmt2(pCalc.total)}đ` : ''));
             return `<button type="button" onclick="onSubPeriodChange('${p.key}')" class="px-3 py-1.5 rounded-xl text-xs font-bold border transition ${
               act ? 'bg-navy-900 text-white border-navy-900' : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200'
-            }">${p.short} ${pSe.submitted ? `(${fmt2(pCalc.total)}đ)` : ''}</button>`;
+            }">${p.short} ${mark ? `<span class="ml-0.5 text-[10px] opacity-90">(${mark})</span>` : ''}</button>`;
           }).join('')}
           <button type="button" onclick="onSubPeriodChange('${currentQuarter}')" class="px-3 py-1.5 rounded-xl text-xs font-extrabold border transition ${
             currentEvalPeriodKey === currentQuarter ? 'bg-amber-400 text-navy-950 border-amber-500' : 'bg-amber-50 hover:bg-amber-100 text-amber-900 border-amber-200'
-          }">Tổng hợp ${qCfg.short} (${fmt2(calcSelfScoreParts(currentUser, currentQuarter).total)}đ)</button>
-          <button type="button" onclick="autoAverageQuarterSelfEval('${currentQuarter}')" class="ml-auto px-3 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 text-xs font-bold" title="Tính điểm trung bình cộng 03 kỳ vào Tổng hợp Quý">
-            ↻ Tính TB 03 kỳ vào ${qCfg.short}
-          </button>
+          }">Tổng hợp ${qCfg.short} (${ensureSelfEvalRecord(currentUser, currentQuarter).submitted ? '🔒 ' : ''}${fmt2(calcSelfScoreParts(currentUser, currentQuarter).total)}đ)</button>
+          ${!isQuarterAvgLocked ? `
+            <button type="button" onclick="autoAverageQuarterSelfEval('${currentQuarter}')" class="ml-auto px-3 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-900 border border-blue-200 text-xs font-bold" title="Tính điểm trung bình cộng 03 kỳ vào Tổng hợp Quý">
+              ↻ Tính TB 03 kỳ vào ${qCfg.short}
+            </button>` : ''}
         </div>` : '';
 
+      const statusBannerHtml = isLocked
+        ? `
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-300 text-xs text-emerald-950 flex items-start gap-2.5">
+            <i data-lucide="lock" class="w-4 h-4 text-emerald-700 shrink-0 mt-0.5"></i>
+            <div>
+              <strong>Kết quả tự chấm điểm đã được gửi chính thức và khóa chỉnh sửa</strong> (ngày gửi: <strong>${escapeHtml(se.submittedDate || '')}</strong>). Bạn không thể tự sửa lại nội dung này. Nếu cần chỉnh sửa, vui lòng liên hệ cấp trên (Tổ trưởng, Phó Hiệu trưởng hoặc Hiệu trưởng) thực hiện <strong>Gửi trả lại</strong>.
+            </div>
+          </div>`
+        : (isReturned
+          ? `
+            <div class="p-3.5 rounded-xl bg-rose-50 border border-rose-300 text-xs text-rose-950 flex items-start gap-2.5">
+              <i data-lucide="undo-2" class="w-4 h-4 text-rose-600 shrink-0 mt-0.5"></i>
+              <div class="space-y-0.5">
+                <div><strong>Hồ sơ tự chấm đã được gửi trả lại để chỉnh sửa</strong> bởi <strong>${escapeHtml(se.returnedBy || 'Cấp trên')}</strong> (ngày ${escapeHtml(se.returnedDate || '')}).</div>
+                <div><strong>Lý do / Yêu cầu:</strong> ${escapeHtml(se.returnReason || 'Đề nghị rà soát và gửi lại.')}</div>
+                <div class="text-[11px] text-rose-800 italic">Sau khi chỉnh sửa xong, hãy bấm <strong>Gửi Tự chấm (Khóa)</strong> để gửi lại chính thức.</div>
+              </div>
+            </div>`
+          : '');
+
       const bm07RowsHtml = buildGeneralCriteriaRowsHtml(BM07_CRITERIA, se.aDetails, {
-        disabled: false,
+        disabled: isLocked,
         onScoreFn: 'updateSelfGeneralDetail',
         onNoteFn: 'updateSelfGeneralNote',
         prefixId: 'self-bm07',
@@ -3262,12 +3432,12 @@
             <div class="text-[11px] text-slate-500">Chỉ tiêu: ${escapeHtml(d.qty || '100%')} • Hạn: ${escapeHtml(d.deadline)}</div>
           </td>
           <td class="p-2.5 text-center font-extrabold text-slate-700">${fmt2(d.points)}</td>
-          <td class="p-2 text-center"><input type="number" min="0" max="100" value="${d.sl}" oninput="updateSelfTaskField(${i},'sl',this.value)" class="w-16 px-2 py-1 border border-slate-300 rounded-lg text-center font-bold bg-white"></td>
-          <td class="p-2 text-center"><input type="number" min="0" max="100" value="${d.cl}" oninput="updateSelfTaskField(${i},'cl',this.value)" class="w-16 px-2 py-1 border border-slate-300 rounded-lg text-center font-bold bg-white"></td>
-          <td class="p-2 text-center"><input type="number" min="0" max="100" value="${d.td}" oninput="updateSelfTaskField(${i},'td',this.value)" class="w-16 px-2 py-1 border border-slate-300 rounded-lg text-center font-bold bg-white"></td>
+          <td class="p-2 text-center"><input type="number" min="0" max="100" ${dis} value="${d.sl}" oninput="updateSelfTaskField(${i},'sl',this.value)" class="w-16 px-2 py-1 border border-slate-300 rounded-lg text-center font-bold bg-white disabled:bg-slate-100 disabled:text-slate-500"></td>
+          <td class="p-2 text-center"><input type="number" min="0" max="100" ${dis} value="${d.cl}" oninput="updateSelfTaskField(${i},'cl',this.value)" class="w-16 px-2 py-1 border border-slate-300 rounded-lg text-center font-bold bg-white disabled:bg-slate-100 disabled:text-slate-500"></td>
+          <td class="p-2 text-center"><input type="number" min="0" max="100" ${dis} value="${d.td}" oninput="updateSelfTaskField(${i},'td',this.value)" class="w-16 px-2 py-1 border border-slate-300 rounded-lg text-center font-bold bg-white disabled:bg-slate-100 disabled:text-slate-500"></td>
           <td class="p-2.5 text-center font-bold text-blue-800" id="self-task-kpi-${i}">${fmt2(d.kpi)}%</td>
           <td class="p-2.5 text-center font-extrabold text-navy-900" id="self-task-pts-${i}">${fmt2(d.achieved)}</td>
-          <td class="p-2"><input type="text" value="${escapeHtml(d.evidenceNote || '')}" oninput="updateSelfTaskText(${i},this.value)" placeholder="Nhập kết quả, minh chứng..." class="w-44 px-2.5 py-1 border border-slate-300 rounded-lg text-xs bg-white"></td>
+          <td class="p-2"><input type="text" ${dis} value="${escapeHtml(d.evidenceNote || '')}" oninput="updateSelfTaskText(${i},this.value)" placeholder="Nhập kết quả, minh chứng..." class="w-44 px-2.5 py-1 border border-slate-300 rounded-lg text-xs bg-white disabled:bg-slate-100 disabled:text-slate-600"></td>
         </tr>`).join('');
 
       document.getElementById('view-self-eval').innerHTML = `
@@ -3276,16 +3446,22 @@
             <div>
               <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-indigo-50 text-indigo-900">Tự đánh giá, chấm điểm cá nhân (Biểu mẫu 03 &amp; Biểu mẫu 07 chi tiết)</span>
               <h2 class="text-lg font-extrabold text-slate-900 mt-1">${escapeHtml(currentUser.name)} — ${getEvalPeriodLabel(currentEvalPeriodKey)}</h2>
-              <p class="text-xs text-slate-500">Chức vụ: <strong>${escapeHtml(currentUser.title)}</strong> • Đơn vị: <strong>${getDeptName(currentUser.dept)}</strong> • Trạng thái: ${se.submitted ? `<span class="text-emerald-700 font-bold">✓ Đã gửi tự chấm (${se.submittedDate})</span>` : `<span class="text-amber-700 font-bold">Chưa gửi tự chấm</span>`}</p>
+              <p class="text-xs text-slate-500">Chức vụ: <strong>${escapeHtml(currentUser.title)}</strong> • Đơn vị: <strong>${getDeptName(currentUser.dept)}</strong> • Trạng thái: ${isLocked ? `<span class="text-emerald-700 font-extrabold">🔒 Đã gửi &amp; khóa (${escapeHtml(se.submittedDate)})</span>` : (isReturned ? `<span class="text-rose-700 font-extrabold">↩ Đã gửi trả lại (${escapeHtml(se.returnedDate)})</span>` : (se.draftSaved ? `<span class="text-blue-700 font-bold">Đã lưu nháp (${escapeHtml(se.draftSavedDate || '')})</span>` : `<span class="text-amber-700 font-bold">Chưa gửi tự chấm</span>`))}</p>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-              <button type="button" onclick="setAllSelfTaskScore(90)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold">Đạt chuẩn (90%)</button>
-              <button type="button" onclick="setAllSelfTaskScore(100)" class="px-3 py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-950 text-xs font-bold">Vượt mức (100%)</button>
-              <button type="button" onclick="saveAndSubmitSelfEval()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs">✓ Lưu &amp; Gửi Tự chấm điểm</button>
+              ${!isLocked ? `
+                <button type="button" onclick="setAllSelfTaskScore(90)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-xs font-bold">Đạt chuẩn (90%)</button>
+                <button type="button" onclick="setAllSelfTaskScore(100)" class="px-3 py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-950 text-xs font-bold">Vượt mức (100%)</button>
+                <button type="button" onclick="saveSelfEvalDraft()" class="px-3.5 py-2 rounded-xl border border-orange-300 bg-orange-50 hover:bg-orange-100 text-navy-900 text-xs font-bold">Lưu nháp</button>
+                <button type="button" onclick="requestSubmitSelfEvalLock()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs">🔒 Gửi Tự chấm (Khóa)</button>` : `
+                <span class="px-3.5 py-2 rounded-xl bg-emerald-100 text-emerald-900 border border-emerald-300 text-xs font-extrabold flex items-center gap-1.5">
+                  <i data-lucide="lock" class="w-3.5 h-3.5"></i><span>Đã gửi — Không thể sửa</span>
+                </span>`}
               <button type="button" onclick="printSelfEvalA4()" class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-extrabold">In Phiếu Tự chấm (A4)</button>
             </div>
           </div>
 
+          ${statusBannerHtml}
           ${periodPills}
 
           <div class="grid grid-cols-2 lg:grid-cols-5 gap-3 pt-2">
@@ -3320,10 +3496,11 @@
               <h3 class="text-sm font-extrabold text-navy-900">1. Tự chấm Tiêu chí chung — Biểu mẫu 07 (Chi tiết 13 tiêu chí = 30,00 điểm)</h3>
               <p class="text-[11px] text-slate-500">Chấm điểm và ghi nhận minh chứng chi tiết cho từng tiêu chí con thuộc 3 nhóm A1 (10đ), A2 (15đ), A3 (5đ).</p>
             </div>
-            <div class="flex items-center gap-1.5">
-              <button type="button" onclick="setSelfGeneralPreset('MAX')" class="px-2.5 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-950 text-xs font-bold">Đặt tối đa (30,00đ)</button>
-              <button type="button" onclick="setSelfGeneralPreset('GOOD')" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">Đặt mức tốt (29,00đ)</button>
-            </div>
+            ${!isLocked ? `
+              <div class="flex items-center gap-1.5">
+                <button type="button" onclick="setSelfGeneralPreset('MAX')" class="px-2.5 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-950 text-xs font-bold">Đặt tối đa (30,00đ)</button>
+                <button type="button" onclick="setSelfGeneralPreset('GOOD')" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">Đặt mức tốt (29,00đ)</button>
+              </div>` : ''}
           </div>
           <table class="w-full text-xs text-left border border-orange-200">
             <thead class="bg-slate-100 text-slate-700 font-extrabold text-[11px] uppercase">
@@ -3372,15 +3549,23 @@
 
           <div class="pt-2">
             <label class="block text-xs font-bold text-slate-700 mb-1">Tự nhận xét ưu điểm, hạn chế, khuyết điểm (nếu có)</label>
-            <textarea rows="2" oninput="ensureSelfEvalRecord(currentUser, currentEvalPeriodKey).selfComment=this.value" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs">${escapeHtml(se.selfComment || '')}</textarea>
+            <textarea rows="2" ${dis} oninput="updateSelfCommentField(this.value)" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs disabled:bg-slate-100 disabled:text-slate-600">${escapeHtml(se.selfComment || '')}</textarea>
           </div>
         </div>`;
       lucide.createIcons();
     }
 
+    function updateSelfCommentField(text) {
+      if (!currentUser) return;
+      const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) return;
+      se.selfComment = text;
+    }
+
     function updateSelfGeneralDetail(dbKey, val, maxVal) {
       if (!currentUser) return;
       const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) return;
       if (!se.aDetails[dbKey]) se.aDetails[dbKey] = { score: 0, note: '' };
       se.aDetails[dbKey].score = Math.min(maxVal, Math.max(0, Number(val || 0)));
       syncBm07TotalsFromDetails(se);
@@ -3390,6 +3575,7 @@
     function updateSelfGeneralNote(dbKey, text) {
       if (!currentUser) return;
       const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) return;
       if (!se.aDetails[dbKey]) se.aDetails[dbKey] = { score: 0, note: '' };
       se.aDetails[dbKey].note = text;
     }
@@ -3397,6 +3583,10 @@
     function setSelfGeneralPreset(mode) {
       if (!currentUser) return;
       const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) {
+        showToast('Kết quả tự chấm đã gửi và bị khóa, không thể chỉnh sửa!', 'warn');
+        return;
+      }
       BM07_CRITERIA.forEach(grp => {
         grp.items.forEach(it => {
           const k = toDbKey(it.code);
@@ -3415,6 +3605,7 @@
     function updateSelfTaskField(idx, key, val) {
       if (!currentUser) return;
       const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) return;
       if (se.taskScores[idx]) {
         se.taskScores[idx][key] = Math.min(100, Math.max(0, Number(val || 0)));
       }
@@ -3432,6 +3623,7 @@
     function updateSelfTaskText(idx, text) {
       if (!currentUser) return;
       const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) return;
       if (se.taskScores[idx]) {
         se.taskScores[idx].evidenceNote = text;
       }
@@ -3440,6 +3632,10 @@
     function setAllSelfTaskScore(pct) {
       if (!currentUser) return;
       const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) {
+        showToast('Kết quả tự chấm đã gửi và bị khóa, không thể chỉnh sửa!', 'warn');
+        return;
+      }
       se.taskScores.forEach(s => { s.sl = pct; s.cl = pct; s.td = pct; });
       renderSelfEvalView();
     }
@@ -3471,8 +3667,12 @@
 
     function autoAverageQuarterSelfEval(qKey) {
       if (!currentUser || !QUARTER_CONFIG[qKey] || qKey === 'YEAR') return;
-      const periods = QUARTER_CONFIG[qKey].periods;
       const seQuarter = ensureSelfEvalRecord(currentUser, qKey);
+      if (seQuarter.submitted) {
+        showToast(`Kết quả tổng hợp ${QUARTER_SHORT[qKey]} đã gửi và bị khóa, không thể ghi đè!`, 'warn');
+        return;
+      }
+      const periods = QUARTER_CONFIG[qKey].periods;
       BM07_CRITERIA.forEach(grp => {
         grp.items.forEach(it => {
           const k = toDbKey(it.code);
@@ -3509,17 +3709,59 @@
       showToast(`Đã tính điểm trung bình cộng 03 kỳ vào Tổng hợp ${QUARTER_SHORT[qKey]}!`);
     }
 
+    function saveSelfEvalDraft() {
+      if (!currentUser) return;
+      const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) {
+        showToast('Kết quả tự chấm đã gửi chính thức và bị khóa, không thể sửa lại!', 'warn');
+        return;
+      }
+      syncBm07TotalsFromDetails(se);
+      se.draftSaved = true;
+      se.draftSavedDate = getTodayVi();
+      saveState();
+      renderSelfEvalView();
+      showToast('Đã lưu nháp tự chấm điểm! Bạn vẫn có thể chỉnh sửa trước khi gửi chính thức.');
+    }
+
+    function requestSubmitSelfEvalLock() {
+      if (!currentUser) return;
+      const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) {
+        showToast('Kết quả tự chấm đã gửi chính thức và bị khóa!', 'warn');
+        return;
+      }
+      const calc = calcSelfScoreParts(currentUser, currentEvalPeriodKey);
+      const rk = classifyRankByScore(calc.total);
+      pendingSubmitLockContext = { type: 'SELF', userId: currentUser.id, periodKey: currentEvalPeriodKey };
+      document.getElementById('csl-title').textContent = 'Xác nhận gửi kết quả tự chấm cá nhân';
+      document.getElementById('csl-message').innerHTML =
+        'Sau khi bấm <strong>Gửi chính thức &amp; Khóa</strong>, kết quả tự chấm này sẽ <strong>không thể tự sửa lại được nữa</strong>. Nếu cần chỉnh sửa, phải được <strong>Tổ trưởng / Phó Hiệu trưởng / Hiệu trưởng</strong> gửi trả lại.';
+      document.getElementById('csl-summary').innerHTML =
+        `<div><strong>Hồ sơ:</strong> ${escapeHtml(currentUser.name)} — ${getEvalPeriodLabel(currentEvalPeriodKey)}</div>
+         <div class="mt-1"><strong>Điểm tự chấm:</strong> A: ${fmt2(calc.a)}/30 • B: ${fmt2(calc.b)}/70 • <span class="text-emerald-800">Tổng: ${fmt2(calc.total)}/100,00đ</span> (${rk})</div>`;
+      document.getElementById('confirm-submit-lock-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
     function saveAndSubmitSelfEval() {
       if (!currentUser) return;
       const se = ensureSelfEvalRecord(currentUser, currentEvalPeriodKey);
+      if (se.submitted) {
+        showToast('Kết quả tự chấm đã gửi chính thức và bị khóa!', 'warn');
+        return;
+      }
       syncBm07TotalsFromDetails(se);
       const calc = calcSelfScoreParts(currentUser, currentEvalPeriodKey);
       se.submitted = true;
-      se.submittedDate = '16/12/2026';
+      se.submittedDate = getTodayVi();
+      se.draftSaved = false;
+      se.returned = false;
+      se.returnReason = '';
       se.selfRank = classifyRankByScore(calc.total);
       saveState();
       renderSelfEvalView();
-      showToast(`Đã lưu & gửi kết quả Tự chấm điểm (${fmt2(calc.total)}đ — ${se.selfRank})!`);
+      showToast(`Đã gửi chính thức và khóa kết quả Tự chấm điểm (${fmt2(calc.total)}đ — ${se.selfRank})!`);
     }
 
     function printSelfEvalA4() {
@@ -3570,7 +3812,7 @@
         <p style="margin:10px 0 4px;font-size:12.5pt"><b>TỔNG ĐIỂM TỰ CHẤM (A + B): ${fmt2(calc.total)} / 100,00 điểm</b> &nbsp;—&nbsp; <b>Mức tự nhận:</b> ${classifyRankByScore(calc.total)}</p>
         <p style="margin:4px 0 12px;font-size:12pt"><b>Tự nhận xét:</b> ${escapeHtml(se.selfComment || '')}</p>
         <table class="sign-block" style="margin-top:16px">
-          <tr><td style="width:50%"></td><td style="width:50%;text-align:center"><i>Hồng Quang, ngày ${se.submittedDate || '16/12/2026'}</i><br/><b>NGƯỜI TỰ CHẤM ĐIỂM</b><br/><br/><br/><br/><b>${escapeHtml(currentUser.name)}</b></td></tr>
+          <tr><td style="width:50%;vertical-align:bottom;font-size:10.5pt;font-style:italic">${se.submitted ? 'Trạng thái: Đã gửi chính thức (Khóa chỉnh sửa)' : 'Trạng thái: Bản nháp chưa gửi'}</td><td style="width:50%;text-align:center"><i>Hồng Quang, ngày ${se.submittedDate || getTodayVi()}</i><br/><b>NGƯỜI TỰ CHẤM ĐIỂM</b><br/><br/><br/><br/><b>${escapeHtml(currentUser.name)}</b></td></tr>
         </table>`;
       openPrintModal(`Phiếu Tự chấm điểm — ${currentUser.name}`, html);
     }
@@ -3654,14 +3896,36 @@
         if (!dept) return;
         const tc = ensureTc01Record(dept.id, currentQuarter);
         const ev = ensureOrgEvalRecord(dept.id, currentQuarter);
+        const isLocked = isOrgLockedForTT(ev);
+        const isReturned = !isLocked && Boolean(ev.returned);
+        const dis = isLocked ? 'disabled' : '';
         const aSum = round2(Number(ev.a1) + Number(ev.a2) + Number(ev.a3));
         const b1Sum = calcOrgEvalB1(dept.id, currentQuarter, ev);
         const b24Sum = round2(Number(ev.b2) + Number(ev.b3) + Number(ev.b4));
         const total = round2(aSum + b1Sum + b24Sum);
         const rk = classifyRankByScore(total);
 
+        const orgStatusBanner = isLocked
+          ? `
+            <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-300 text-xs text-emerald-950 flex items-start gap-2.5">
+              <i data-lucide="lock" class="w-4 h-4 text-emerald-700 shrink-0 mt-0.5"></i>
+              <div>
+                <strong>Kết quả tự đánh giá của ${escapeHtml(dept.name)} đã được gửi chính thức và khóa chỉnh sửa</strong>${ev.htFinalized ? ' (Hiệu trưởng đã công nhận kết quả)' : ''}. Nếu cần bổ sung, chỉnh sửa, vui lòng đề nghị <strong>Phó Hiệu trưởng phụ trách</strong> hoặc <strong>Hiệu trưởng</strong> thực hiện <strong>Gửi trả lại</strong>.
+              </div>
+            </div>`
+          : (isReturned
+            ? `
+              <div class="p-3.5 rounded-xl bg-rose-50 border border-rose-300 text-xs text-rose-950 flex items-start gap-2.5">
+                <i data-lucide="undo-2" class="w-4 h-4 text-rose-600 shrink-0 mt-0.5"></i>
+                <div class="space-y-0.5">
+                  <div><strong>Kết quả tự đánh giá Tổ đã được gửi trả lại</strong> bởi <strong>${escapeHtml(ev.returnedBy || 'Ban Giám hiệu')}</strong> (ngày ${escapeHtml(ev.returnedDate || '')}).</div>
+                  <div><strong>Lý do / Yêu cầu:</strong> ${escapeHtml(ev.returnReason || 'Đề nghị rà soát và gửi lại.')}</div>
+                </div>
+              </div>`
+            : '');
+
         const aRowsHtml = buildGeneralCriteriaRowsHtml(ORG_A_CRITERIA, ev.aDetails, {
-          disabled: false,
+          disabled: isLocked,
           onScoreFn: 'updateInlineOrgADetail',
           onNoteFn: 'updateInlineOrgANote',
           prefixId: 'org-inline',
@@ -3680,7 +3944,7 @@
               </td>
               <td class="p-2.5 text-center font-bold whitespace-nowrap">${fmt2(t.max)}</td>
               <td class="p-2 text-center">
-                <select onchange="updateInlineOrgB1Level(${i}, this.value)" class="px-2 py-1.5 border border-orange-200 rounded-lg font-bold bg-white">
+                <select ${dis} onchange="updateInlineOrgB1Level(${i}, this.value)" class="px-2 py-1.5 border border-orange-200 rounded-lg font-bold bg-white disabled:bg-slate-100 disabled:text-slate-500">
                   <option value="4" ${lv === 4 ? 'selected' : ''}>Mức 4 (100%)</option>
                   <option value="3" ${lv === 3 ? 'selected' : ''}>Mức 3 (75%)</option>
                   <option value="2" ${lv === 2 ? 'selected' : ''}>Mức 2 (50%)</option>
@@ -3690,13 +3954,13 @@
               </td>
               <td class="p-2.5 text-center font-extrabold text-navy-900" id="org-inline-b1-pt-${i}">${fmt2(pts)}</td>
               <td class="p-2">
-                <input type="text" value="${escapeHtml(ev.taskNotes?.[i] || '')}" oninput="updateInlineOrgB1Note(${i}, this.value)" placeholder="Kết quả thực tế, minh chứng..." class="w-full min-w-[160px] px-2.5 py-1.5 border border-orange-200 rounded-lg text-xs bg-white" />
+                <input type="text" ${dis} value="${escapeHtml(ev.taskNotes?.[i] || '')}" oninput="updateInlineOrgB1Note(${i}, this.value)" placeholder="Kết quả thực tế, minh chứng..." class="w-full min-w-[160px] px-2.5 py-1.5 border border-orange-200 rounded-lg text-xs bg-white disabled:bg-slate-100 disabled:text-slate-600" />
               </td>
             </tr>`;
         }).join('');
 
         const b24RowsHtml = buildOrgB24RowsHtml(tc, ev, {
-          disabled: false,
+          disabled: isLocked,
           onScoreFn: 'updateInlineOrgB24Detail',
           onNoteFn: 'updateInlineOrgB24Note',
           prefixId: 'org-inline'
@@ -3708,14 +3972,21 @@
               <div>
                 <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-950">Tự đánh giá Tổ chi tiết (Mẫu TC-02, TC-03 &amp; TC-06)</span>
                 <h2 class="text-lg font-extrabold text-slate-900 mt-1">Tự đánh giá ${dept.name} — ${QUARTER_LABELS[currentQuarter]}</h2>
-                <p class="text-xs text-slate-500">Tổ trưởng: <strong>${escapeHtml(dept.headName)}</strong> • Lãnh đạo phụ trách xác nhận: <strong>${escapeHtml(dept.vpName)}</strong> (${ev.vpConfirmed ? `<span class="text-emerald-700 font-bold">✓ Đã xác nhận</span>` : `<span class="text-amber-700 font-bold">Chờ PHT xác nhận</span>`})</p>
+                <p class="text-xs text-slate-500">Tổ trưởng: <strong>${escapeHtml(dept.headName)}</strong> • Lãnh đạo phụ trách xác nhận: <strong>${escapeHtml(dept.vpName)}</strong> (${ev.vpConfirmed ? `<span class="text-emerald-700 font-bold">✓ Đã xác nhận</span>` : (isLocked ? `<span class="text-emerald-700 font-bold">🔒 Đã gửi — Chờ XN</span>` : (isReturned ? `<span class="text-rose-700 font-bold">↩ Đã gửi trả lại</span>` : `<span class="text-amber-700 font-bold">Chưa gửi</span>`))})</p>
               </div>
               <div class="flex flex-wrap items-center gap-2">
-                <button type="button" onclick="setInlineOrgPreset('MAX')" class="px-3 py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-950 text-xs font-bold">Tối đa (100,00đ)</button>
-                <button type="button" onclick="saveInlineOrgSelfEval()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs">✓ Lưu &amp; Gửi Tự đánh giá Tổ</button>
+                ${!isLocked ? `
+                  <button type="button" onclick="setInlineOrgPreset('MAX')" class="px-3 py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-950 text-xs font-bold">Tối đa (100,00đ)</button>
+                  <button type="button" onclick="saveInlineOrgDraft()" class="px-3.5 py-2 rounded-xl border border-orange-300 bg-orange-50 hover:bg-orange-100 text-navy-900 text-xs font-bold">Lưu nháp</button>
+                  <button type="button" onclick="requestSubmitOrgEvalLock('${dept.id}', false)" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs">🔒 Gửi Tự đánh giá Tổ (Khóa)</button>` : `
+                  <span class="px-3.5 py-2 rounded-xl bg-emerald-100 text-emerald-900 border border-emerald-300 text-xs font-extrabold flex items-center gap-1.5">
+                    <i data-lucide="lock" class="w-3.5 h-3.5"></i><span>Đã gửi — Không thể sửa</span>
+                  </span>`}
                 <button type="button" onclick="printOrgEvalA4('${dept.id}')" class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-extrabold">In Phiếu Tổ (A4)</button>
               </div>
             </div>
+
+            ${orgStatusBanner}
 
             <div class="grid grid-cols-2 lg:grid-cols-5 gap-3">
               <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><div class="text-[10px] font-bold text-slate-500 uppercase">Tiêu chí chung (A)</div><div class="text-lg font-extrabold text-navy-900" id="org-inline-card-a">${fmt2(aSum)} / 30,00đ</div></div>
@@ -3781,7 +4052,7 @@
 
             <div class="pt-2">
               <label class="block text-xs font-bold text-slate-700 mb-1">Nội dung tự đánh giá chung của Tổ (ưu điểm, hạn chế, đề xuất)</label>
-              <textarea rows="2" oninput="ensureOrgEvalRecord('${dept.id}', currentQuarter).comment=this.value" class="w-full px-3 py-2 border border-orange-200 rounded-xl text-xs">${escapeHtml(ev.comment || '')}</textarea>
+              <textarea rows="2" ${dis} oninput="updateInlineOrgComment(this.value)" class="w-full px-3 py-2 border border-orange-200 rounded-xl text-xs disabled:bg-slate-100 disabled:text-slate-600">${escapeHtml(ev.comment || '')}</textarea>
             </div>
             ${ev.vpConfirmed ? `<div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-950"><strong>Ý kiến xác nhận của ${escapeHtml(ev.vpConfirmedBy)}:</strong> ${escapeHtml(ev.vpNote || 'Nhất trí với nội dung tự đánh giá của tổ.')}</div>` : ''}
           </div>`;
@@ -3798,6 +4069,7 @@
         const b = round2(b1 + Number(ev.b2 || 0) + Number(ev.b3 || 0) + Number(ev.b4 || 0));
         const total = round2(a + b);
         const canVpSign = canVpConfirmOrg(currentUser, d.id);
+        const canReturn = canReturnOrgEval(currentUser, d.id) && isOrgLockedForTT(ev);
 
         let actionHtml = '';
         if (isHT) {
@@ -3811,6 +4083,14 @@
           actionHtml = `<button type="button" onclick="openOrgEvalModal('${d.id}')" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs">Xem chi tiết</button>`;
         }
 
+        const statusSub = ev.vpConfirmed
+          ? `<span class="text-[10px] font-bold text-emerald-700">✓ ${escapeHtml(ev.vpConfirmedBy)} đã XN</span>`
+          : (ev.returned && !ev.evaluated
+            ? `<span class="text-[10px] font-bold text-rose-700" title="${escapeHtml(ev.returnReason || '')}">↩ Đã trả lại (${escapeHtml(ev.returnedBy || '')})</span>`
+            : (isOrgLockedForTT(ev)
+              ? `<span class="text-[10px] font-bold text-emerald-700">🔒 Đã gửi — Chờ XN/duyệt</span>`
+              : `<span class="text-[10px] text-slate-400">Chưa gửi tự ĐG</span>`));
+
         return `
           <tr class="border-b border-slate-200 hover:bg-slate-50">
             <td class="p-3 text-center font-bold text-slate-500">${i + 1}</td>
@@ -3823,15 +4103,14 @@
             <td class="p-3 text-center font-bold">${ev.evaluated ? fmt2(b - b1) : '—'}</td>
             <td class="p-3 text-center font-extrabold text-navy-900 text-sm">${ev.evaluated ? fmt2(total) : '—'}</td>
             <td class="p-3 text-center">
-              ${rankBadgeHtml(ev.evaluated ? ev.rank : 'Chưa đánh giá')}
-              <div class="mt-1">
-                ${ev.vpConfirmed
-                  ? `<span class="text-[10px] font-bold text-emerald-700">✓ ${escapeHtml(ev.vpConfirmedBy)} đã XN</span>`
-                  : `<span class="text-[10px] text-slate-400">Chờ PHT xác nhận</span>`}
-              </div>
+              ${ev.returned && !ev.evaluated
+                ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 text-rose-700 border border-rose-200">↩ Đã trả lại Tổ</span>`
+                : rankBadgeHtml(ev.evaluated ? ev.rank : 'Chưa đánh giá')}
+              <div class="mt-1">${statusSub}</div>
             </td>
             <td class="p-3 text-center whitespace-nowrap space-x-1">
               ${actionHtml}
+              ${canReturn ? `<button type="button" onclick="openReturnEvalModal('ORG', '${d.id}', '${currentQuarter}')" class="px-2.5 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-extrabold">↩ Gửi trả lại</button>` : ''}
               <button type="button" onclick="printOrgEvalA4('${d.id}')" class="px-2.5 py-1.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold">In A4</button>
             </td>
           </tr>`;
@@ -3887,28 +4166,34 @@
       const b24Sum = round2(Number(ev.b2) + Number(ev.b3) + Number(ev.b4));
       const total = round2(aSum + b1Sum + b24Sum);
       const rk = classifyRankByScore(total);
-      ev.rank = rk;
 
-      const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
-      setText('org-inline-sum-a1', fmt2(ev.a1));
-      setText('org-inline-sum-a2', fmt2(ev.a2));
-      setText('org-inline-sum-a3', fmt2(ev.a3));
-      setText('org-inline-tot-a', fmt2(aSum));
-      setText('org-inline-tot-b1', fmt2(b1Sum));
-      setText('org-inline-sum-b2', fmt2(ev.b2));
-      setText('org-inline-sum-b3', fmt2(ev.b3));
-      setText('org-inline-sum-b4', fmt2(ev.b4));
-      setText('org-inline-tot-b24', fmt2(b24Sum));
-      setText('org-inline-card-a', `${fmt2(aSum)} / 30,00đ`);
-      setText('org-inline-card-b1', `${fmt2(b1Sum)} / 30,00đ`);
-      setText('org-inline-card-b24', `${fmt2(b24Sum)} / 40,00đ`);
-      setText('org-inline-card-tot', `${fmt2(total)} / 100,00đ`);
+      const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      setTxt('org-inline-sum-a1', fmt2(ev.a1));
+      setTxt('org-inline-sum-a2', fmt2(ev.a2));
+      setTxt('org-inline-sum-a3', fmt2(ev.a3));
+      setTxt('org-inline-tot-a', fmt2(aSum));
+      setTxt('org-inline-tot-b1', fmt2(b1Sum));
+      setTxt('org-inline-sum-b2', fmt2(ev.b2));
+      setTxt('org-inline-sum-b3', fmt2(ev.b3));
+      setTxt('org-inline-sum-b4', fmt2(ev.b4));
+      setTxt('org-inline-tot-b24', fmt2(b24Sum));
+      setTxt('org-inline-card-a', `${fmt2(aSum)} / 30,00đ`);
+      setTxt('org-inline-card-b1', `${fmt2(b1Sum)} / 30,00đ`);
+      setTxt('org-inline-card-b24', `${fmt2(b24Sum)} / 40,00đ`);
+      setTxt('org-inline-card-tot', `${fmt2(total)} / 100,00đ`);
       const rkEl = document.getElementById('org-inline-card-rank');
       if (rkEl) rkEl.innerHTML = rankBadgeHtml(rk);
     }
 
+    function updateInlineOrgComment(text) {
+      const ev = ensureOrgEvalRecord(currentUser.dept, currentQuarter);
+      if (isOrgLockedForTT(ev)) return;
+      ev.comment = text;
+    }
+
     function updateInlineOrgADetail(dbKey, val, maxVal) {
       const ev = ensureOrgEvalRecord(currentUser.dept, currentQuarter);
+      if (isOrgLockedForTT(ev)) return;
       if (!ev.aDetails[dbKey]) ev.aDetails[dbKey] = { score: 0, note: '' };
       ev.aDetails[dbKey].score = Math.min(maxVal, Math.max(0, Number(val || 0)));
       refreshInlineOrgTotals(currentUser.dept);
@@ -3916,6 +4201,7 @@
 
     function updateInlineOrgANote(dbKey, text) {
       const ev = ensureOrgEvalRecord(currentUser.dept, currentQuarter);
+      if (isOrgLockedForTT(ev)) return;
       if (!ev.aDetails[dbKey]) ev.aDetails[dbKey] = { score: 0, note: '' };
       ev.aDetails[dbKey].note = text;
     }
@@ -3923,6 +4209,7 @@
     function updateInlineOrgB1Level(idx, val) {
       const tc = ensureTc01Record(currentUser.dept, currentQuarter);
       const ev = ensureOrgEvalRecord(currentUser.dept, currentQuarter);
+      if (isOrgLockedForTT(ev)) return;
       ev.taskLevels[idx] = Number(val);
       const pt = round2((Number(tc.tasks[idx]?.max || 0) * Number(val)) / 4);
       const cell = document.getElementById(`org-inline-b1-pt-${idx}`);
@@ -3932,11 +4219,13 @@
 
     function updateInlineOrgB1Note(idx, text) {
       const ev = ensureOrgEvalRecord(currentUser.dept, currentQuarter);
+      if (isOrgLockedForTT(ev)) return;
       ev.taskNotes[idx] = text;
     }
 
     function updateInlineOrgB24Detail(dbKey, val, maxVal) {
       const ev = ensureOrgEvalRecord(currentUser.dept, currentQuarter);
+      if (isOrgLockedForTT(ev)) return;
       if (!ev.b24Details[dbKey]) ev.b24Details[dbKey] = { score: 0, note: '' };
       ev.b24Details[dbKey].score = Math.min(maxVal, Math.max(0, Number(val || 0)));
       refreshInlineOrgTotals(currentUser.dept);
@@ -3944,6 +4233,7 @@
 
     function updateInlineOrgB24Note(dbKey, text) {
       const ev = ensureOrgEvalRecord(currentUser.dept, currentQuarter);
+      if (isOrgLockedForTT(ev)) return;
       if (!ev.b24Details[dbKey]) ev.b24Details[dbKey] = { score: 0, note: '' };
       ev.b24Details[dbKey].note = text;
     }
@@ -3951,6 +4241,10 @@
     function setInlineOrgPreset(mode) {
       const tc = ensureTc01Record(currentUser.dept, currentQuarter);
       const ev = ensureOrgEvalRecord(currentUser.dept, currentQuarter);
+      if (isOrgLockedForTT(ev)) {
+        showToast('Kết quả tự đánh giá Tổ đã gửi và bị khóa, không thể chỉnh sửa!', 'warn');
+        return;
+      }
       if (mode === 'MAX') {
         ORG_A_CRITERIA.forEach(grp => grp.items.forEach(it => {
           ev.aDetails[toDbKey(it.code)] = { ...(ev.aDetails[toDbKey(it.code)] || {}), score: it.max };
@@ -3964,19 +4258,45 @@
       renderEvalOrgView();
     }
 
+    function saveInlineOrgDraft() {
+      const deptId = currentUser.dept;
+      const tc = ensureTc01Record(deptId, currentQuarter);
+      const ev = ensureOrgEvalRecord(deptId, currentQuarter);
+      if (isOrgLockedForTT(ev)) {
+        showToast('Kết quả tự đánh giá Tổ đã gửi và bị khóa!', 'warn');
+        return;
+      }
+      syncOrgEvalTotalsFromDetails(ev, tc);
+      ev.draftSaved = true;
+      saveState();
+      renderEvalOrgView();
+      showToast(`Đã lưu nháp Tự đánh giá ${getDeptName(deptId)}! Bạn vẫn có thể sửa trước khi gửi chính thức.`);
+    }
+
     function saveInlineOrgSelfEval() {
       const deptId = currentUser.dept;
       const tc = ensureTc01Record(deptId, currentQuarter);
       const ev = ensureOrgEvalRecord(deptId, currentQuarter);
+      if (isOrgLockedForTT(ev)) {
+        showToast('Kết quả tự đánh giá Tổ đã gửi và bị khóa!', 'warn');
+        return;
+      }
       syncOrgEvalTotalsFromDetails(ev, tc);
       const tot = calcOrgEvalTotal(deptId, currentQuarter, ev);
+      const today = getTodayVi();
       ev.evaluated = true;
-      ev.evaluatedBy = `${currentUser.title} ${currentUser.name}`;
-      ev.evaluatedDate = '16/12/2026';
+      ev.ttSubmitted = true;
+      ev.ttSubmittedBy = `${currentUser.title} ${currentUser.name}`;
+      ev.ttSubmittedDate = today;
+      ev.draftSaved = false;
+      ev.returned = false;
+      ev.returnReason = '';
+      ev.evaluatedBy = ev.ttSubmittedBy;
+      ev.evaluatedDate = today;
       ev.rank = classifyRankByScore(tot);
       saveState();
       renderEvalOrgView();
-      showToast(`Đã lưu & gửi Tự đánh giá ${getDeptName(deptId)}: ${fmt2(tot)}đ (${ev.rank})!`);
+      showToast(`Đã gửi chính thức và khóa Tự đánh giá ${getDeptName(deptId)}: ${fmt2(tot)}đ (${ev.rank})!`);
     }
 
     function openOrgEvalModal(deptId) {
@@ -3987,8 +4307,10 @@
 
       const tc = ensureTc01Record(deptId, currentQuarter);
       const ev = ensureOrgEvalRecord(deptId, currentQuarter);
-      const canScore = currentUser && (currentUser.role === 'HT' || canSelfEvalOrg(currentUser, deptId));
+      const lockedForTT = currentUser.role === 'TT' && isOrgLockedForTT(ev);
+      const canScore = currentUser && (currentUser.role === 'HT' || (canSelfEvalOrg(currentUser, deptId) && !lockedForTT));
       const canConfirm = canVpConfirmOrg(currentUser, deptId);
+      const canReturn = canReturnOrgEval(currentUser, deptId) && isOrgLockedForTT(ev);
       const draftCopy = JSON.parse(JSON.stringify(ev));
       ensureOrgEvalDetails(draftCopy, tc);
 
@@ -3997,6 +4319,7 @@
         quarter: currentQuarter,
         canScore,
         canConfirm,
+        canReturn,
         draft: draftCopy
       };
       document.getElementById('oem-sub').textContent = `${QUARTER_LABELS[currentQuarter]} • Tổ trưởng: ${dept.headName} • Phụ trách: ${dept.vpName}`;
@@ -4013,9 +4336,15 @@
 
     function renderOrgEvalModalBody() {
       if (!editingOrgEvalContext) return;
-      const { deptId, quarter, canScore, canConfirm, draft } = editingOrgEvalContext;
+      const { deptId, quarter, canScore, canConfirm, canReturn, draft } = editingOrgEvalContext;
       const tc = ensureTc01Record(deptId, quarter);
       const dis = canScore ? '' : 'disabled';
+
+      const modalStateBanner = draft.returned && !draft.evaluated
+        ? `<div class="p-3 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-950"><strong>↩ Đã gửi trả lại</strong> bởi <strong>${escapeHtml(draft.returnedBy || '')}</strong> (${escapeHtml(draft.returnedDate || '')}): ${escapeHtml(draft.returnReason || '')}</div>`
+        : (currentUser.role === 'TT' && isOrgLockedForTT(draft)
+          ? `<div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-950"><strong>🔒 Đã gửi chính thức và khóa chỉnh sửa.</strong> Liên hệ Phó Hiệu trưởng phụ trách hoặc Hiệu trưởng nếu cần gửi trả lại.</div>`
+          : '');
 
       const aRowsHtml = buildGeneralCriteriaRowsHtml(ORG_A_CRITERIA, draft.aDetails, {
         disabled: !canScore,
@@ -4059,6 +4388,7 @@
       const b24Sum = round2(Number(draft.b2) + Number(draft.b3) + Number(draft.b4));
 
       document.getElementById('oem-body').innerHTML = `
+        ${modalStateBanner}
         <div>
           <h4 class="font-extrabold text-navy-900 mb-2">1. Tiêu chí chung của Tổ — Nhóm A (Chi tiết 11 tiêu chí = 30,00 điểm)</h4>
           <div class="border border-orange-200 rounded-xl overflow-x-auto">
@@ -4133,13 +4463,32 @@
       updateOrgEvalSummaryBar();
 
       let btns = `<button type="button" onclick="closeOrgEvalModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold">Đóng</button>`;
-      if (canScore) {
-        btns += `<button type="button" onclick="saveOrgEvalModal()" class="px-5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-extrabold">${currentUser.role === 'TT' ? 'Lưu & Gửi Tự đánh giá Tổ' : 'Công nhận Kết quả Đánh giá Tổ'}</button>`;
+      if (canScore && currentUser.role === 'TT') {
+        btns += `<button type="button" onclick="saveOrgEvalDraftFromModal()" class="px-4 py-2 rounded-xl border border-orange-300 bg-orange-50 hover:bg-orange-100 text-navy-900 text-xs font-bold">Lưu nháp</button>`;
+        btns += `<button type="button" onclick="requestSubmitOrgEvalLock('${deptId}', true)" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold">🔒 Gửi Tự đánh giá Tổ (Khóa)</button>`;
+      } else if (canScore && currentUser.role === 'HT') {
+        btns += `<button type="button" onclick="saveOrgEvalModal()" class="px-5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-extrabold">Công nhận Kết quả Đánh giá Tổ</button>`;
       }
       if (canConfirm && currentUser.role === 'PHT') {
         btns += `<button type="button" onclick="confirmOrgEvalByVpModal()" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold">✓ Ký xác nhận Nội dung Đánh giá Tổ</button>`;
       }
+      if (canReturn) {
+        btns += `<button type="button" onclick="openReturnEvalModal('ORG', '${deptId}', '${quarter}')" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold">↩ Gửi trả lại Tổ</button>`;
+      }
       document.getElementById('oem-actions').innerHTML = btns;
+    }
+
+    function saveOrgEvalDraftFromModal() {
+      if (!editingOrgEvalContext || !editingOrgEvalContext.canScore || currentUser.role !== 'TT') return;
+      const { deptId, quarter, draft } = editingOrgEvalContext;
+      const tc = ensureTc01Record(deptId, quarter);
+      syncOrgEvalTotalsFromDetails(draft, tc);
+      draft.draftSaved = true;
+      appState.orgEvals[deptId][quarter] = draft;
+      saveState();
+      closeOrgEvalModal();
+      renderEvalOrgView();
+      showToast(`Đã lưu nháp Tự đánh giá ${getDeptName(deptId)}!`);
     }
 
     function updateModalOrgADetail(dbKey, val, maxVal) {
@@ -4200,15 +4549,26 @@
       if (!editingOrgEvalContext || !editingOrgEvalContext.canScore) return;
       const { deptId, quarter, draft } = editingOrgEvalContext;
       const tot = calcOrgEvalTotal(deptId, quarter, draft);
+      const today = getTodayVi();
       draft.evaluated = true;
+      if (currentUser.role === 'HT') {
+        draft.htFinalized = true;
+      } else {
+        draft.ttSubmitted = true;
+        draft.ttSubmittedBy = `${currentUser.title} ${currentUser.name}`;
+        draft.ttSubmittedDate = today;
+      }
+      draft.draftSaved = false;
+      draft.returned = false;
+      draft.returnReason = '';
       draft.evaluatedBy = `${currentUser.title} ${currentUser.name}`;
-      draft.evaluatedDate = '16/12/2026';
+      draft.evaluatedDate = today;
       draft.rank = classifyRankByScore(tot);
       appState.orgEvals[deptId][quarter] = draft;
       saveState();
       closeOrgEvalModal();
       renderEvalOrgView();
-      showToast(`Đã lưu kết quả ${currentUser.role === 'TT' ? 'tự đánh giá' : 'đánh giá'} ${getDeptName(deptId)}: ${fmt2(tot)}đ (${draft.rank})!`);
+      showToast(`Đã lưu kết quả ${currentUser.role === 'TT' ? 'tự đánh giá (đã khóa)' : 'công nhận đánh giá'} ${getDeptName(deptId)}: ${fmt2(tot)}đ (${draft.rank})!`);
     }
 
     function confirmOrgEvalByVpModal() {
@@ -4216,7 +4576,8 @@
       const { deptId, quarter, draft } = editingOrgEvalContext;
       draft.vpConfirmed = true;
       draft.vpConfirmedBy = `${currentUser.title} ${currentUser.name}`;
-      draft.vpConfirmedDate = '16/12/2026';
+      draft.vpConfirmedDate = getTodayVi();
+      draft.returned = false;
       if (!draft.vpNote) draft.vpNote = 'Nhất trí với nội dung tự đánh giá của tổ.';
       appState.orgEvals[deptId][quarter] = draft;
       saveState();
@@ -4314,7 +4675,7 @@
           <tr>
             <td style="width:33%;text-align:center"><b>TỔ TRƯỞNG</b><br/><br/><br/><br/><b>${escapeHtml(dept.headName)}</b></td>
             <td style="width:33%;text-align:center"><b>XÁC NHẬN CỦA PHT</b><br/><br/><br/><br/><b>${escapeHtml(dept.vpName)}</b></td>
-            <td style="width:34%;text-align:center"><i>Hồng Quang, ngày ${escapeHtml(ev.evaluatedDate || '16/12/2026')}</i><br/><b>HIỆU TRƯỞNG</b><br/><br/><br/><br/><b>Trần Văn Tuyền</b></td>
+            <td style="width:34%;text-align:center"><i>Hồng Quang, ngày ${escapeHtml(ev.evaluatedDate || getTodayVi())}</i><br/><b>HIỆU TRƯỞNG</b><br/><br/><br/><br/><b>Trần Văn Tuyền</b></td>
           </tr>
         </table>`;
       openPrintModal(`Đánh giá Tổ — ${dept.name}`, html);
@@ -4354,7 +4715,7 @@
           <tbody>${rows}</tbody>
         </table>
         <table class="sign-block" style="margin-top:18px">
-          <tr><td style="width:50%"></td><td style="width:50%;text-align:center"><i>Hồng Quang, ngày 16 tháng 12 năm 2026</i><br/><b>HIỆU TRƯỞNG</b><br/><br/><br/><br/><b>Trần Văn Tuyền</b></td></tr>
+          <tr><td style="width:50%"></td><td style="width:50%;text-align:center"><i>Hồng Quang, ngày ${getTodayVi()}</i><br/><b>HIỆU TRƯỞNG</b><br/><br/><br/><br/><b>Trần Văn Tuyền</b></td></tr>
         </table>`;
       openPrintModal(`Mẫu TC-05 — Tổng hợp Xếp loại 07 Tổ`, html);
     }
@@ -4400,6 +4761,11 @@
 
       if (selectedEvalStaffStatus === 'SELF_DONE') {
         filtered = filtered.filter(u => ensureSelfEvalRecord(u, currentEvalPeriodKey).submitted);
+      } else if (selectedEvalStaffStatus === 'RETURNED') {
+        filtered = filtered.filter(u => {
+          const seItem = ensureSelfEvalRecord(u, currentEvalPeriodKey);
+          return !seItem.submitted && Boolean(seItem.returned);
+        });
       } else if (selectedEvalStaffStatus === 'WAIT_EVAL') {
         filtered = filtered.filter(u => !ensureStaffEvalRecord(u, currentEvalPeriodKey).evaluated);
       } else if (selectedEvalStaffStatus === 'WAIT_VP') {
@@ -4427,6 +4793,7 @@
         const calc = calcStaffScoreParts(u, currentEvalPeriodKey);
         const canGrade = canEvaluateStaff(currentUser, u);
         const canConfirm = canVpConfirmMember(currentUser, u) && ev.evaluated && !ev.vpConfirmed;
+        const canReturn = canReturnSelfEval(currentUser, u) && se.submitted;
         const evaluatorRoleText = (u.role === 'PHT' || u.role === 'TT')
           ? 'Hiệu trưởng Trần Văn Tuyền'
           : `Tổ trưởng ${getDeptHeadUser(u.dept)?.name || ''}`;
@@ -4451,8 +4818,12 @@
             </td>
             <td class="p-3 text-center">
               ${se.submitted
-                ? `<span class="px-2 py-0.5 rounded-lg bg-indigo-50 text-indigo-900 font-extrabold">${fmt2(selfCalc.total)}đ</span>`
-                : `<span class="text-slate-400 italic text-[11px]">Chưa gửi</span>`}
+                ? `<span class="px-2 py-0.5 rounded-lg bg-indigo-50 text-indigo-900 font-extrabold">${fmt2(selfCalc.total)}đ</span><div class="text-[10px] font-bold text-emerald-700 mt-0.5">🔒 Đã gửi</div>`
+                : (se.returned
+                  ? `<span class="px-2 py-0.5 rounded-lg bg-rose-50 text-rose-700 border border-rose-200 text-[10px] font-bold" title="${escapeHtml(se.returnReason || '')}">↩ Đã trả lại</span>`
+                  : (se.draftSaved
+                    ? `<span class="text-blue-700 font-semibold text-[11px]">Bản nháp (${fmt2(selfCalc.total)}đ)</span>`
+                    : `<span class="text-slate-400 italic text-[11px]">Chưa gửi</span>`))}
             </td>
             <td class="p-3 text-[11px] text-slate-600">${escapeHtml(evaluatorRoleText)}</td>
             <td class="p-3 text-center font-bold">${ev.evaluated ? fmt2(calc.a) : '—'}</td>
@@ -4462,6 +4833,7 @@
             <td class="p-3 text-center">${confirmHtml}</td>
             <td class="p-3 text-center whitespace-nowrap space-x-1">
               ${canGrade ? `<button type="button" onclick="openStaffEvalModal('${u.id}')" class="px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-navy-950 text-xs font-extrabold">${ev.evaluated ? 'Sửa điểm' : 'Chấm điểm'}</button>` : `<button type="button" onclick="openStaffEvalModal('${u.id}')" class="px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">Xem</button>`}
+              ${canReturn ? `<button type="button" onclick="openReturnEvalModal('SELF', '${u.id}', '${currentEvalPeriodKey}')" class="px-2.5 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-extrabold">↩ Gửi trả lại</button>` : ''}
               ${canConfirm ? `<button type="button" onclick="confirmStaffScoreByVp('${u.id}')" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold">Xác nhận điểm</button>` : ''}
               <button type="button" onclick="printStaffEvalA4('${u.id}')" class="px-2.5 py-1.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold">In A4</button>
             </td>
@@ -4480,7 +4852,8 @@
               <select onchange="selectedEvalStaffDept=this.value;renderEvalStaffView()" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-slate-50">${filterOpts}</select>
               <select onchange="selectedEvalStaffStatus=this.value;renderEvalStaffView()" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-slate-50">
                 <option value="ALL" ${selectedEvalStaffStatus === 'ALL' ? 'selected' : ''}>Tất cả trạng thái</option>
-                <option value="SELF_DONE" ${selectedEvalStaffStatus === 'SELF_DONE' ? 'selected' : ''}>Đã gửi Tự chấm cá nhân</option>
+                <option value="SELF_DONE" ${selectedEvalStaffStatus === 'SELF_DONE' ? 'selected' : ''}>Đã gửi Tự chấm (Đã khóa)</option>
+                <option value="RETURNED" ${selectedEvalStaffStatus === 'RETURNED' ? 'selected' : ''}>Đã gửi trả lại tự chấm</option>
                 <option value="WAIT_EVAL" ${selectedEvalStaffStatus === 'WAIT_EVAL' ? 'selected' : ''}>Chưa chấm điểm</option>
                 <option value="WAIT_VP" ${selectedEvalStaffStatus === 'WAIT_VP' ? 'selected' : ''}>Chờ PHT xác nhận điểm</option>
               </select>
@@ -4574,6 +4947,25 @@
       d.aDetails[dbKey].note = text;
     }
 
+    function updateModalStaffTaskField(idx, key, val) {
+      if (!editingStaffEvalContext || !editingStaffEvalContext.canGrade) return;
+      const d = editingStaffEvalContext.draft;
+      if (!d.taskScores[idx]) return;
+      d.taskScores[idx][key] = Math.min(100, Math.max(0, Number(val || 0)));
+      const target = USERS_DATA.find(u => u.id === editingStaffEvalContext.userId);
+      const qBase = editingStaffEvalContext.periodKey.startsWith('Q') ? editingStaffEvalContext.periodKey.slice(0, 2) : 'YEAR';
+      const bm = ensureBm02Record(target, qBase);
+      const t = bm.tasks[idx];
+      const sc = d.taskScores[idx];
+      const kpi = round2(Number(sc.sl) * 0.2 + Number(sc.cl) * 0.65 + Number(sc.td) * 0.15);
+      const pts = round2((Number(t.points) * kpi) / 100);
+      const kpiEl = document.getElementById(`sem-task-kpi-${idx}`);
+      const ptsEl = document.getElementById(`sem-task-pts-${idx}`);
+      if (kpiEl) kpiEl.textContent = `${fmt2(kpi)}%`;
+      if (ptsEl) ptsEl.textContent = fmt2(pts);
+      updateStaffEvalSummary();
+    }
+
     function renderStaffEvalModalBody() {
       if (!editingStaffEvalContext) return;
       const { userId, periodKey, canGrade, canConfirm, draft } = editingStaffEvalContext;
@@ -4612,6 +5004,8 @@
           </tr>${itemRows}`;
       }).join('');
 
+      const aSumCur = round2(Number(draft.a1 || 0) + Number(draft.a2 || 0) + Number(draft.a3 || 0));
+
       const taskRows = bm.tasks.map((t, i) => {
         const sc = draft.taskScores[i] || { sl: 90, cl: 90, td: 90, resultNote: '' };
         const selfItem = se.taskScores?.[i] || { sl: 90, cl: 90, td: 90, evidenceNote: '' };
@@ -4625,20 +5019,29 @@
               <div class="text-[10px] text-indigo-700 mt-0.5">Cá nhân tự chấm: SL ${selfItem.sl}% • CL ${selfItem.cl}% • TĐ ${selfItem.td}% (${escapeHtml(selfItem.evidenceNote || 'Chưa ghi MC')})</div>
             </td>
             <td class="p-2 text-center font-bold">${fmt2(t.points)}</td>
-            <td class="p-2"><input type="number" min="0" max="100" ${dis} value="${sc.sl}" oninput="editingStaffEvalContext.draft.taskScores[${i}].sl=Math.min(100,Math.max(0,Number(this.value||0)));renderStaffEvalModalBody()" class="w-16 px-2 py-1 border rounded text-center font-bold"></td>
-            <td class="p-2"><input type="number" min="0" max="100" ${dis} value="${sc.cl}" oninput="editingStaffEvalContext.draft.taskScores[${i}].cl=Math.min(100,Math.max(0,Number(this.value||0)));renderStaffEvalModalBody()" class="w-16 px-2 py-1 border rounded text-center font-bold"></td>
-            <td class="p-2"><input type="number" min="0" max="100" ${dis} value="${sc.td}" oninput="editingStaffEvalContext.draft.taskScores[${i}].td=Math.min(100,Math.max(0,Number(this.value||0)));renderStaffEvalModalBody()" class="w-16 px-2 py-1 border rounded text-center font-bold"></td>
-            <td class="p-2 text-center font-bold text-blue-800">${fmt2(kpi)}%</td>
-            <td class="p-2 text-center font-extrabold text-navy-900">${fmt2(pts)}</td>
+            <td class="p-2"><input type="number" min="0" max="100" ${dis} value="${sc.sl}" oninput="updateModalStaffTaskField(${i},'sl',this.value)" class="w-16 px-2 py-1 border rounded text-center font-bold"></td>
+            <td class="p-2"><input type="number" min="0" max="100" ${dis} value="${sc.cl}" oninput="updateModalStaffTaskField(${i},'cl',this.value)" class="w-16 px-2 py-1 border rounded text-center font-bold"></td>
+            <td class="p-2"><input type="number" min="0" max="100" ${dis} value="${sc.td}" oninput="updateModalStaffTaskField(${i},'td',this.value)" class="w-16 px-2 py-1 border rounded text-center font-bold"></td>
+            <td class="p-2 text-center font-bold text-blue-800" id="sem-task-kpi-${i}">${fmt2(kpi)}%</td>
+            <td class="p-2 text-center font-extrabold text-navy-900" id="sem-task-pts-${i}">${fmt2(pts)}</td>
           </tr>`;
       }).join('');
 
       document.getElementById('sem-body').innerHTML = `
         <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-200 flex flex-wrap items-center justify-between gap-2">
           <div class="text-xs text-indigo-950">
-            <strong>Kết quả Tự chấm cá nhân:</strong> ${se.submitted ? `<span class="font-extrabold text-indigo-800">${fmt2(selfCalc.total)} / 100,00đ</span> (A: ${fmt2(selfCalc.a)}/30 • B: ${fmt2(selfCalc.b)}/70)` : '<i>Cá nhân chưa gửi tự chấm điểm kỳ này</i>'}
+            <strong>Kết quả Tự chấm cá nhân:</strong> ${se.submitted
+              ? `<span class="font-extrabold text-indigo-800">${fmt2(selfCalc.total)} / 100,00đ</span> (A: ${fmt2(selfCalc.a)}/30 • B: ${fmt2(selfCalc.b)}/70) — <span class="text-emerald-700 font-bold">🔒 Đã gửi (${escapeHtml(se.submittedDate)})</span>`
+              : (se.returned
+                ? `<span class="text-rose-700 font-bold">↩ Đã gửi trả lại (${escapeHtml(se.returnedBy || '')}, ngày ${escapeHtml(se.returnedDate || '')}): ${escapeHtml(se.returnReason || '')}</span>`
+                : '<i>Cá nhân chưa gửi tự chấm điểm kỳ này</i>')}
           </div>
-          ${canGrade ? `<button type="button" onclick="copySelfScoreToOfficial()" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold">⤵ Sao chép điểm Tự chấm sang điểm Đánh giá</button>` : ''}
+          <div class="flex flex-wrap items-center gap-2">
+            ${canReturnSelfEval(currentUser, target) && se.submitted
+              ? `<button type="button" onclick="openReturnEvalModal('SELF', '${target.id}', '${periodKey}')" class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold">↩ Gửi trả lại tự chấm</button>`
+              : ''}
+            ${canGrade ? `<button type="button" onclick="copySelfScoreToOfficial()" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold">⤵ Sao chép điểm Tự chấm sang điểm Đánh giá</button>` : ''}
+          </div>
         </div>
 
         <div>
@@ -4646,14 +5049,20 @@
           <div class="border border-orange-200 rounded-xl overflow-x-auto">
             <table class="w-full text-left">
               <thead class="bg-slate-100 text-[11px] font-extrabold uppercase">
-                <tr><th class="p-2 text-center w-16">Mã</th><th class="p-2">Tiêu chí &amp; Tự chấm của cá nhân</th><th class="p-2 text-center w-20">Tối đa</th><th class="p-2 text-center w-24">Điểm ĐG</th><th class="p-2 w-48">Ghi chú</th></tr>
+                <tr>
+                  <th class="p-2 text-center w-16">Mã</th>
+                  <th class="p-2">Nội dung tiêu chí (đối chiếu Tự chấm)</th>
+                  <th class="p-2 text-center w-20">Tối đa</th>
+                  <th class="p-2 text-center w-24">Điểm ĐG</th>
+                  <th class="p-2 w-48">Ghi chú thẩm định</th>
+                </tr>
               </thead>
               <tbody>
                 ${staffBm07Rows}
                 <tr class="bg-amber-100/80 border-t-2 border-orange-300 font-extrabold text-navy-900">
                   <td colspan="2" class="p-2 text-right">Cộng điểm Tiêu chí chung (A):</td>
                   <td class="p-2 text-center">30,00</td>
-                  <td class="p-2 text-center text-orange-800" id="sem-tot-a">${fmt2(Number(draft.a1) + Number(draft.a2) + Number(draft.a3))}</td>
+                  <td class="p-2 text-center text-orange-800" id="sem-tot-a">${fmt2(aSumCur)}</td>
                   <td></td>
                 </tr>
               </tbody>
@@ -4733,7 +5142,7 @@
       updateStaffEvalSummary();
       draft.evaluated = true;
       draft.evaluatorName = `${currentUser.title} ${currentUser.name}`;
-      draft.evaluatedDate = '16/12/2026';
+      draft.evaluatedDate = getTodayVi();
       if (isTeamMemberRole(target)) {
         draft.vpConfirmed = false;
         draft.vpConfirmedBy = '';
@@ -4755,7 +5164,7 @@
       }
       ev.vpConfirmed = true;
       ev.vpConfirmedBy = `${currentUser.title} ${currentUser.name}`;
-      ev.vpConfirmedDate = '16/12/2026';
+      ev.vpConfirmedDate = getTodayVi();
       saveState();
       renderEvalStaffView();
       showToast(`Đã ký xác nhận kết quả chấm điểm của ${target.name}!`);
@@ -4770,7 +5179,7 @@
         if (canVpConfirmMember(currentUser, u) && ev.evaluated && !ev.vpConfirmed) {
           ev.vpConfirmed = true;
           ev.vpConfirmedBy = `${currentUser.title} ${currentUser.name}`;
-          ev.vpConfirmedDate = '16/12/2026';
+          ev.vpConfirmedDate = getTodayVi();
           cnt++;
         }
       });
@@ -4809,7 +5218,7 @@
           <td style="width:34%;text-align:center"><b>XÁC NHẬN CỦA PHÓ HIỆU TRƯỞNG</b><br/><i>${ev.vpConfirmed ? '(Đã ký xác nhận)' : ''}</i><br/><br/><br/><b>${dept ? escapeHtml(dept.vpName) : 'Trần Văn Tuyền'}</b></td>`
         : `
           <td style="width:50%;text-align:center"><b>NGƯỜI ĐƯỢC ĐÁNH GIÁ</b><br/><br/><br/><br/><b>${escapeHtml(u.name)}</b></td>
-          <td style="width:50%;text-align:center"><i>Hồng Quang, ngày ${ev.evaluatedDate || '16/12/2026'}</i><br/><b>HIỆU TRƯỞNG ĐÁNH GIÁ</b><br/><br/><br/><br/><b>Trần Văn Tuyền</b></td>`;
+          <td style="width:50%;text-align:center"><i>Hồng Quang, ngày ${escapeHtml(ev.evaluatedDate || getTodayVi())}</i><br/><b>HIỆU TRƯỞNG ĐÁNH GIÁ</b><br/><br/><br/><br/><b>Trần Văn Tuyền</b></td>`;
 
       const html = `
         <table>
@@ -4842,17 +5251,15 @@
       openPrintModal(`Phiếu Đánh giá KPI — ${u.name}`, html);
     }
 
-    // ==================== VIEW 7: QUẢN LÝ 62 TÀI KHOẢN (HIỆU TRƯỞNG) ====================
-    let accSearchKeyword = '';
-    let accDeptFilter = 'ALL';
-
-    function renderAccountsView() {
-      if (!currentUser || currentUser.role !== 'HT') return;
+    // ==================== VIEW 7: QUẢN LÝ TÀI KHOẢN (HIỆU TRƯỞNG) ====================
+    function renderAccountsTableRows() {
+      const container = document.getElementById('acc-table-container');
+      if (!container || !currentUser || currentUser.role !== 'HT') return;
       const kw = accSearchKeyword.trim().toLowerCase();
       const list = USERS_DATA.filter(u => {
         if (accDeptFilter !== 'ALL' && u.dept !== accDeptFilter) return false;
         if (!kw) return true;
-        return u.name.toLowerCase().includes(kw) || u.username.toLowerCase().includes(kw) || u.title.toLowerCase().includes(kw);
+        return u.name.toLowerCase().includes(kw) || u.username.toLowerCase().includes(kw) || (u.title || '').toLowerCase().includes(kw);
       });
 
       const rows = list.map((u, i) => {
@@ -4880,6 +5287,24 @@
           </tr>`;
       }).join('');
 
+      container.innerHTML = `
+        <table class="w-full text-xs text-left">
+          <thead class="bg-slate-100 text-slate-700 uppercase text-[11px] font-extrabold border-b border-slate-200">
+            <tr>
+              <th class="p-3 text-center">STT</th>
+              <th class="p-3">Họ và tên / Chức vụ</th>
+              <th class="p-3">Tên đăng nhập (Username)</th>
+              <th class="p-3">Đơn vị</th>
+              <th class="p-3 text-center">Trạng thái Mật khẩu</th>
+              <th class="p-3 text-center">Thao tác</th>
+            </tr>
+          </thead>
+          <tbody>${rows || '<tr><td colspan="6" class="p-6 text-center text-slate-400 italic">Không tìm thấy tài khoản phù hợp.</td></tr>'}</tbody>
+        </table>`;
+    }
+
+    function renderAccountsView() {
+      if (!currentUser || currentUser.role !== 'HT') return;
       document.getElementById('view-accounts').innerHTML = `
         <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div>
@@ -4888,8 +5313,8 @@
             <p class="text-xs text-slate-500">Thêm mới, sửa họ tên, sửa tên tài khoản đăng nhập (username), phân công chuyên môn, cấp lại mật khẩu hoặc xoá tài khoản.</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
-            <input type="text" value="${escapeHtml(accSearchKeyword)}" oninput="accSearchKeyword=this.value;renderAccountsView()" placeholder="Tìm họ tên, username..." class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-semibold" />
-            <select onchange="accDeptFilter=this.value;renderAccountsView()" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-slate-50">
+            <input type="text" value="${escapeHtml(accSearchKeyword)}" oninput="accSearchKeyword=this.value;renderAccountsTableRows()" placeholder="Tìm họ tên, username..." class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-semibold" />
+            <select onchange="accDeptFilter=this.value;renderAccountsTableRows()" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-slate-50">
               <option value="ALL">Tất cả đơn vị (${USERS_DATA.length})</option>
               <option value="BGH" ${accDeptFilter === 'BGH' ? 'selected' : ''}>Ban Giám hiệu</option>
               ${DEPARTMENTS.map(d => `<option value="${d.id}" ${accDeptFilter === d.id ? 'selected' : ''}>${d.name}</option>`).join('')}
@@ -4898,21 +5323,8 @@
           </div>
         </div>
 
-        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs overflow-x-auto">
-          <table class="w-full text-xs text-left">
-            <thead class="bg-slate-100 text-slate-700 uppercase text-[11px] font-extrabold border-b border-slate-200">
-              <tr>
-                <th class="p-3 text-center">STT</th>
-                <th class="p-3">Họ và tên / Chức vụ</th>
-                <th class="p-3">Tên đăng nhập (Username)</th>
-                <th class="p-3">Đơn vị</th>
-                <th class="p-3 text-center">Trạng thái Mật khẩu</th>
-                <th class="p-3 text-center">Thao tác</th>
-              </tr>
-            </thead>
-            <tbody>${rows}</tbody>
-          </table>
-        </div>`;
+        <div id="acc-table-container" class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs overflow-x-auto"></div>`;
+      renderAccountsTableRows();
       lucide.createIcons();
     }
 
@@ -4920,7 +5332,10 @@
       const id = document.getElementById('afm-id').value;
       if (id || manualUsernameEdit) return;
       const base = slugifyVi(val);
-      if (!base) { document.getElementById('afm-username').value = ''; return; }
+      if (!base) {
+        document.getElementById('afm-username').value = '';
+        return;
+      }
       let candidate = base;
       let n = 2;
       while (USERS_DATA.some(u => u.username.toLowerCase() === candidate)) {
@@ -4950,6 +5365,7 @@
         document.getElementById('afm-password').value = '123456';
         document.getElementById('afm-require-change').checked = true;
         document.getElementById('afm-regen-wrap').classList.add('hidden');
+        document.getElementById('afm-regen-tasks').checked = false;
       } else {
         const u = USERS_DATA.find(x => x.id === userId);
         if (!u) return;
@@ -4974,6 +5390,7 @@
     }
 
     function saveAccountForm() {
+      if (!currentUser || currentUser.role !== 'HT') return;
       const editId = document.getElementById('afm-id').value.trim();
       const name = document.getElementById('afm-name').value.trim();
       const username = slugifyVi(document.getElementById('afm-username').value) || slugifyVi(name);
@@ -4984,7 +5401,7 @@
       const assignment = document.getElementById('afm-assignment').value.trim();
       const password = document.getElementById('afm-password').value.trim() || '123456';
       const requireChange = document.getElementById('afm-require-change').checked;
-      const regenTasks = document.getElementById('afm-regen-tasks')?.checked;
+      const regenTasks = Boolean(document.getElementById('afm-regen-tasks')?.checked);
       const errEl = document.getElementById('afm-error');
 
       if (!name || !username) {
@@ -5001,6 +5418,7 @@
       if (!editId) {
         const newId = 'u_' + Date.now();
         const newUser = { id: newId, username, name, role, dept, title, vtvl, assignment };
+        if (role === 'PHT') newUser.subDepts = [];
         USERS_DATA.push(newUser);
         appState.auth[newId] = { password, requireChange };
         appState.bm02[newId] = {};
@@ -5014,6 +5432,7 @@
           appState.staffEvals[newId][pk] = createDefaultStaffEval(newUser, appState.bm02[newId][qBase]);
           appState.selfEvals[newId][pk] = createDefaultSelfEval(newUser, appState.bm02[newId][qBase]);
         });
+        syncDeptHeadsFromUsers();
         showToast(`Đã thêm tài khoản mới: ${name} (${username})! Tổng: ${USERS_DATA.length} tài khoản.`);
       } else {
         const u = USERS_DATA.find(x => x.id === editId);
@@ -5025,6 +5444,7 @@
         u.title = title;
         u.vtvl = vtvl;
         u.assignment = assignment;
+        if (role === 'PHT' && !Array.isArray(u.subDepts)) u.subDepts = [];
         appState.auth[u.id] = { password, requireChange };
         if (regenTasks) {
           ['Q1', 'Q2', 'Q3', 'Q4', 'YEAR'].forEach(q => {
@@ -5035,10 +5455,17 @@
             appState.staffEvals[u.id][pk] = createDefaultStaffEval(u, appState.bm02[u.id][qBase]);
             appState.selfEvals[u.id][pk] = createDefaultSelfEval(u, appState.bm02[u.id][qBase]);
           });
+        } else {
+          ['Q1', 'Q2', 'Q3', 'Q4', 'YEAR'].forEach(q => {
+            const bm = ensureBm02Record(u, q);
+            bm.assignment = assignment;
+          });
         }
-        if (role === 'TT') {
-          const dObj = DEPARTMENTS.find(d => d.id === dept);
-          if (dObj) { dObj.headId = u.id; dObj.headName = u.name; }
+        syncDeptHeadsFromUsers();
+        if (currentUser.id === u.id) {
+          currentUser = u;
+          document.getElementById('current-user-name').textContent = u.name;
+          document.getElementById('current-user-role').textContent = `${u.title} • ${getDeptName(u.dept)}`;
         }
         showToast(`Đã cập nhật thông tin tài khoản ${name} (${username})!`);
       }
@@ -5052,6 +5479,7 @@
     }
 
     function resetUserPassword(userId) {
+      if (!currentUser || currentUser.role !== 'HT') return;
       const u = USERS_DATA.find(x => x.id === userId);
       if (!u) return;
       appState.auth[u.id] = { password: '123456', requireChange: true };
@@ -5061,16 +5489,18 @@
     }
 
     function askDeleteAccount(userId) {
+      if (!currentUser || currentUser.role !== 'HT') return;
       const u = USERS_DATA.find(x => x.id === userId);
       if (!u || u.id === currentUser.id) return;
       pendingDeleteUserId = userId;
       document.getElementById('delete-account-msg').innerHTML =
         `Bạn có chắc chắn muốn xoá tài khoản <strong>${escapeHtml(u.name)}</strong> (<code>${escapeHtml(u.username)}</code> — ${getDeptName(u.dept)})? Tổng số tài khoản sẽ giảm từ <strong>${USERS_DATA.length}</strong> xuống <strong>${USERS_DATA.length - 1}</strong>.`;
       document.getElementById('delete-account-modal').classList.remove('hidden');
+      lucide.createIcons();
     }
 
     function confirmDeleteAccount() {
-      if (!pendingDeleteUserId) return;
+      if (!pendingDeleteUserId || !currentUser || currentUser.role !== 'HT') return;
       const idx = USERS_DATA.findIndex(u => u.id === pendingDeleteUserId);
       if (idx !== -1) {
         const removed = USERS_DATA.splice(idx, 1)[0];
@@ -5078,6 +5508,7 @@
         delete appState.bm02[removed.id];
         delete appState.staffEvals[removed.id];
         if (appState.selfEvals) delete appState.selfEvals[removed.id];
+        syncDeptHeadsFromUsers();
         saveState();
         updateAllCounters();
         populateLoginSelect();
@@ -5087,6 +5518,177 @@
       }
       pendingDeleteUserId = null;
       document.getElementById('delete-account-modal').classList.add('hidden');
+    }
+
+    // ==================== XỬ LÝ XÁC NHẬN KHÓA TỰ CHẤM & GỬI TRẢ LẠI ====================
+    function requestSubmitOrgEvalLock(deptId, fromModal) {
+      const dept = DEPARTMENTS.find(d => d.id === deptId);
+      if (!dept || !canSelfEvalOrg(currentUser, deptId)) return;
+      const tc = ensureTc01Record(deptId, currentQuarter);
+      const evSource = fromModal && editingOrgEvalContext ? editingOrgEvalContext.draft : ensureOrgEvalRecord(deptId, currentQuarter);
+      if (isOrgLockedForTT(ensureOrgEvalRecord(deptId, currentQuarter))) {
+        showToast('Kết quả tự đánh giá Tổ đã gửi và bị khóa!', 'warn');
+        return;
+      }
+      syncOrgEvalTotalsFromDetails(evSource, tc);
+      const tot = calcOrgEvalTotal(deptId, currentQuarter, evSource);
+      const rk = classifyRankByScore(tot);
+      pendingSubmitLockContext = { type: 'ORG', deptId, quarter: currentQuarter, fromModal: Boolean(fromModal) };
+
+      document.getElementById('csl-title').textContent = `Xác nhận gửi tự đánh giá ${dept.name}`;
+      document.getElementById('csl-message').innerHTML =
+        'Sau khi bấm <strong>Gửi chính thức &amp; Khóa</strong>, Tổ trưởng sẽ <strong>không thể tự sửa lại</strong> kết quả tự đánh giá tổ nữa. Chỉ <strong>Phó Hiệu trưởng phụ trách</strong> hoặc <strong>Hiệu trưởng</strong> mới có quyền <strong>Gửi trả lại</strong> để mở khóa.';
+      document.getElementById('csl-summary').innerHTML =
+        `<div><strong>Đơn vị:</strong> ${escapeHtml(dept.name)} — ${QUARTER_LABELS[currentQuarter]}</div>
+         <div class="mt-1"><strong>Tổng điểm tự đánh giá:</strong> <span class="text-emerald-800">${fmt2(tot)} / 100,00đ</span> (${rk})</div>`;
+      document.getElementById('confirm-submit-lock-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closeConfirmSubmitLockModal() {
+      pendingSubmitLockContext = null;
+      document.getElementById('confirm-submit-lock-modal').classList.add('hidden');
+    }
+
+    function confirmSubmitLockAction() {
+      if (!pendingSubmitLockContext) return;
+      const ctx = pendingSubmitLockContext;
+      closeConfirmSubmitLockModal();
+
+      if (ctx.type === 'SELF') {
+        saveAndSubmitSelfEval();
+        return;
+      }
+      if (ctx.type === 'ORG') {
+        if (ctx.fromModal && editingOrgEvalContext && editingOrgEvalContext.deptId === ctx.deptId) {
+          saveOrgEvalModal();
+        } else {
+          saveInlineOrgSelfEval();
+        }
+      }
+    }
+
+    function openReturnEvalModal(type, targetId, periodKey) {
+      if (!currentUser) return;
+      const errEl = document.getElementById('rem-error');
+      const reasonEl = document.getElementById('rem-reason');
+      const resetWrap = document.getElementById('rem-reset-official-wrap');
+      const resetChk = document.getElementById('rem-reset-official');
+      errEl.classList.add('hidden');
+      reasonEl.value = '';
+      resetChk.checked = false;
+
+      if (type === 'SELF') {
+        const target = USERS_DATA.find(u => u.id === targetId);
+        if (!target || !canReturnSelfEval(currentUser, target)) {
+          showToast('Bạn không có quyền gửi trả lại hồ sơ này!', 'error');
+          return;
+        }
+        const ev = ensureStaffEvalRecord(target, periodKey);
+        document.getElementById('rem-title').textContent = 'Gửi trả lại kết quả tự chấm cá nhân';
+        document.getElementById('rem-target-info').innerHTML =
+          `<div><strong>Cá nhân:</strong> ${escapeHtml(target.name)} — ${escapeHtml(target.title)} (${getDeptName(target.dept)})</div>
+           <div class="mt-0.5"><strong>Kỳ đánh giá:</strong> ${getEvalPeriodLabel(periodKey)}</div>`;
+        if (ev.evaluated || ev.vpConfirmed) {
+          resetWrap.classList.remove('hidden');
+        } else {
+          resetWrap.classList.add('hidden');
+        }
+      } else if (type === 'ORG') {
+        const dept = DEPARTMENTS.find(d => d.id === targetId);
+        if (!dept || !canReturnOrgEval(currentUser, targetId)) {
+          showToast('Bạn không có quyền gửi trả lại kết quả của tổ này!', 'error');
+          return;
+        }
+        document.getElementById('rem-title').textContent = `Gửi trả lại kết quả tự đánh giá ${dept.name}`;
+        document.getElementById('rem-target-info').innerHTML =
+          `<div><strong>Đơn vị:</strong> ${escapeHtml(dept.name)} (Tổ trưởng: ${escapeHtml(dept.headName)})</div>
+           <div class="mt-0.5"><strong>Kỳ đánh giá:</strong> ${QUARTER_LABELS[periodKey] || periodKey}</div>`;
+        resetWrap.classList.add('hidden');
+      } else {
+        return;
+      }
+
+      pendingReturnContext = { type, targetId, periodKey };
+      document.getElementById('return-eval-modal').classList.remove('hidden');
+      setTimeout(() => reasonEl.focus(), 50);
+      lucide.createIcons();
+    }
+
+    function closeReturnEvalModal() {
+      pendingReturnContext = null;
+      document.getElementById('return-eval-modal').classList.add('hidden');
+    }
+
+    function setReturnReasonPreset(text) {
+      const reasonEl = document.getElementById('rem-reason');
+      if (reasonEl) {
+        reasonEl.value = text;
+        reasonEl.focus();
+      }
+    }
+
+    function confirmReturnEvalAction() {
+      if (!pendingReturnContext || !currentUser) return;
+      const reason = document.getElementById('rem-reason').value.trim();
+      const errEl = document.getElementById('rem-error');
+      if (!reason) {
+        errEl.textContent = 'Vui lòng nhập lý do gửi trả lại để người tự chấm biết nội dung cần chỉnh sửa!';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      const { type, targetId, periodKey } = pendingReturnContext;
+      const today = getTodayVi();
+      const senderLabel = `${currentUser.title} ${currentUser.name}`;
+
+      if (type === 'SELF') {
+        const target = USERS_DATA.find(u => u.id === targetId);
+        if (!target || !canReturnSelfEval(currentUser, target)) return;
+        const se = ensureSelfEvalRecord(target, periodKey);
+        se.submitted = false;
+        se.draftSaved = true;
+        se.returned = true;
+        se.returnedBy = senderLabel;
+        se.returnedDate = today;
+        se.returnReason = reason;
+        se.selfRank = 'Chưa tự chấm';
+
+        if (document.getElementById('rem-reset-official')?.checked) {
+          const ev = ensureStaffEvalRecord(target, periodKey);
+          ev.evaluated = false;
+          ev.vpConfirmed = false;
+          ev.vpConfirmedBy = '';
+          ev.vpConfirmedDate = '';
+          ev.rank = 'Chưa đánh giá';
+        }
+
+        saveState();
+        closeReturnEvalModal();
+        closeStaffEvalModal();
+        renderEvalStaffView();
+        showToast(`Đã gửi trả lại kết quả tự chấm của ${target.name} để chỉnh sửa!`);
+      } else if (type === 'ORG') {
+        const dept = DEPARTMENTS.find(d => d.id === targetId);
+        if (!dept || !canReturnOrgEval(currentUser, targetId)) return;
+        const ev = ensureOrgEvalRecord(targetId, periodKey);
+        ev.ttSubmitted = false;
+        ev.htFinalized = false;
+        ev.evaluated = false;
+        ev.vpConfirmed = false;
+        ev.vpConfirmedBy = '';
+        ev.vpConfirmedDate = '';
+        ev.returned = true;
+        ev.returnedBy = senderLabel;
+        ev.returnedDate = today;
+        ev.returnReason = reason;
+        ev.rank = 'Chưa đánh giá';
+
+        saveState();
+        closeReturnEvalModal();
+        closeOrgEvalModal();
+        renderEvalOrgView();
+        showToast(`Đã gửi trả lại kết quả tự đánh giá của ${dept.name} cho Tổ trưởng!`);
+      }
     }
 
     // ==================== IN A4 ĐA TRANG, KHÔI PHỤC, TẢI HTML & SAO LƯU JSON ====================
@@ -5200,6 +5802,7 @@
       safeRemoveLocal(STORAGE_KEY);
       appState = createInitialState();
       USERS_DATA = appState.users;
+      syncDeptHeadsFromUsers();
       saveState();
       document.getElementById('confirm-reset-modal').classList.add('hidden');
       populateLoginSelect();
@@ -5217,7 +5820,7 @@
       clone.querySelector('#login-screen')?.classList.remove('hidden');
       clone.querySelector('#app-shell')?.classList.add('hidden');
       clone.querySelector('#print-area')?.setAttribute('contenteditable', 'true');
-      ['#print-preview-modal', '#tc01-edit-modal', '#task-assign-modal', '#org-eval-modal', '#staff-eval-modal', '#account-form-modal', '#delete-account-modal', '#confirm-reset-modal', '#web-deploy-guide-modal', '#change-password-modal'].forEach(sel => {
+      ['#print-preview-modal', '#tc01-edit-modal', '#task-assign-modal', '#org-eval-modal', '#staff-eval-modal', '#account-form-modal', '#delete-account-modal', '#confirm-reset-modal', '#web-deploy-guide-modal', '#change-password-modal', '#confirm-submit-lock-modal', '#return-eval-modal'].forEach(sel => {
         clone.querySelector(sel)?.classList.add('hidden');
       });
       clone.querySelectorAll('svg[data-lucide]').forEach(svg => {
@@ -5266,6 +5869,7 @@
           }
           appState = st;
           USERS_DATA = appState.users;
+          syncDeptHeadsFromUsers();
           saveState();
           populateLoginSelect();
           if (currentUser) {
@@ -5289,4 +5893,4 @@
     });
   </script>
 
-<iframe style="display: none;"></iframe><iframe src="https://s-gke-apse1-nssi2-3.asia-southeast1.firebasedatabase.app/.lp?dframe=t&amp;id=599367&amp;pw=7hkQkSMyGo&amp;ns=kpitranvanbao-5f970-default-rtdb" style="display: none;"></iframe></body></html>
+<iframe style="display: none;"></iframe><iframe src="https://s-gke-apse1-nssi2-3.asia-southeast1.firebasedatabase.app/.lp?dframe=t&amp;id=603705&amp;pw=3evvD5D4oL&amp;ns=kpitranvanbao-5f970-default-rtdb" style="display: none;"></iframe></body></html>
